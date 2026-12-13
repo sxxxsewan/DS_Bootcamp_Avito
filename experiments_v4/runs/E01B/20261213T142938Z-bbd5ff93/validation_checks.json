@@ -1,0 +1,112 @@
+{
+  "T2_input_valid": {
+    "pass": true,
+    "detail": "618995 candidates"
+  },
+  "T3_input_valid": {
+    "pass": true,
+    "detail": "628634 candidates"
+  },
+  "T2_controls": {
+    "pass": true,
+    "detail": {
+      "actual": [
+        618995,
+        5958,
+        0.30111
+      ],
+      "expected": [
+        618995,
+        5958,
+        0.30111
+      ]
+    }
+  },
+  "T3_controls": {
+    "pass": true,
+    "detail": {
+      "actual": [
+        628634,
+        5938,
+        0.290715
+      ],
+      "expected": [
+        628634,
+        5938,
+        0.290715
+      ]
+    }
+  },
+  "T23_controls": {
+    "pass": true,
+    "detail": {
+      "actual": [
+        1247629,
+        11896,
+        0.295921
+      ],
+      "expected": [
+        1247629,
+        11896,
+        0.295921
+      ]
+    }
+  },
+  "oracle_1_equals_champion_per_search": {
+    "pass": true,
+    "detail": null
+  },
+  "oracle_all_equals_one_per_search": {
+    "pass": true,
+    "detail": null
+  },
+  "oracle_monotonic_per_search": {
+    "pass": true,
+    "detail": null
+  },
+  "oracle_not_below_champion_per_search": {
+    "pass": true,
+    "detail": null
+  },
+  "loss_decomposition_per_search": {
+    "pass": true,
+    "detail": null
+  },
+  "increments_sum_to_loss_per_search": {
+    "pass": true,
+    "detail": null
+  },
+  "T23_segment_counts": {
+    "pass": true,
+    "detail": {
+      "single": 6371,
+      "multiple": 5525
+    }
+  },
+  "T23_mass_coverage_10": {
+    "pass": true,
+    "detail": {
+      "actual": 0.48501765347901027,
+      "previous": 0.48501765347901027
+    }
+  },
+  "T23_mass_coverage_20": {
+    "pass": true,
+    "detail": {
+      "actual": 0.750594098330327,
+      "previous": 0.750594098330327
+    }
+  },
+  "combined_search_weighting": {
+    "pass": true,
+    "detail": null
+  },
+  "T23_top10_positive_diagnostics": {
+    "pass": true,
+    "detail": {
+      "no_positive_pct": 35.88601210490921,
+      "all_positives_pct": 34.81002017484869
+    }
+  },
+  "runtime_seconds": 6.771554994003964
+}

@@ -1,0 +1,67 @@
+{
+  "champion_model": true,
+  "test_size": true,
+  "z42_finite": true,
+  "zr_finite": true,
+  "S01_reconstruction": {
+    "max_abs": 0.0,
+    "mismatch_over_1e-10": 0,
+    "changed_ordered_top10": 0
+  },
+  "S01_reconstruction_valid": true,
+  "packer_S01_control": true,
+  "S01_repack": {
+    "identical": true,
+    "sha256": "bc31f683eb0dd4805925e91e77c8bd885753705fbcc029362cf3cc33f31364f7"
+  },
+  "S01_repack_identical": true,
+  "train_keys": true,
+  "train_day_groups": true,
+  "train_dimensions": true,
+  "targets": true,
+  "train_schema": true,
+  "model_valid": true,
+  "test_keys": true,
+  "test_day_groups": true,
+  "test_dimensions": true,
+  "test_schema": true,
+  "predictions_finite": true,
+  "champion_parity": {
+    "max_abs": 0.0,
+    "over_1e-10": 0
+  },
+  "champion_parity_valid": true,
+  "z_y42_finite": true,
+  "z_y2026_finite": true,
+  "z_r_raw_finite": true,
+  "blend_finite": true,
+  "roundtrip": true,
+  "final": {
+    "rows": 979632,
+    "searches": 29368,
+    "duplicate_keys": 0,
+    "missing_candidates": 0,
+    "nonfinite": 0
+  },
+  "ranking_groups": true,
+  "ranking_changes": {
+    "searches": 29368,
+    "changed_ordered_top10": 26607,
+    "changed_membership": 11789,
+    "changed_top1": 2537,
+    "changed_top1_percent": 8.638654317624626,
+    "mean_top10_set_overlap": 0.9340813129937348
+  },
+  "packer_submission-top10": true,
+  "txt_format": true,
+  "fingerprint_match": true,
+  "payload_changed": true,
+  "packing": {
+    "exit_code": 0,
+    "bytes": 262107,
+    "sha256": "289f844cb0fe8ac88783143c8e07b952abc2f88c551733f7513d6fed6525b65d",
+    "fingerprint_match": true
+  },
+  "status": "PASS",
+  "fit_calls": 1
+}

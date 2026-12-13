@@ -1,0 +1,608 @@
+{
+  "synthetic_0": {
+    "pass": true,
+    "detail": [
+      1,
+      1.0,
+      1
+    ]
+  },
+  "synthetic_1": {
+    "pass": true,
+    "detail": [
+      0,
+      0.0,
+      1
+    ]
+  },
+  "synthetic_2": {
+    "pass": true,
+    "detail": [
+      0,
+      0.0,
+      0
+    ]
+  },
+  "synthetic_3": {
+    "pass": true,
+    "detail": [
+      0,
+      0.0,
+      0
+    ]
+  },
+  "synthetic_4": {
+    "pass": true,
+    "detail": [
+      0,
+      0,
+      0
+    ]
+  },
+  "synthetic_5": {
+    "pass": true,
+    "detail": [
+      0,
+      0,
+      0
+    ]
+  },
+  "frozen_schema": {
+    "pass": true,
+    "detail": null
+  },
+  "memory_T2_feature_construction": {
+    "pass": true,
+    "detail": {
+      "available_gib": 8.200492858886719,
+      "required_gib": 5
+    }
+  },
+  "T2_train_dimensions": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_train_labels": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_valid_dimensions": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_valid_labels": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_disjoint": {
+    "pass": true,
+    "detail": null
+  },
+  "schema_T2_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "schema_R_RAW_T2_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "schema_T2_B_RAW_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_reference_Y42": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.30110970565437917
+    }
+  },
+  "T2_reference_R_RAW": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.29788491998417443
+    }
+  },
+  "T2_reference_B_RAW": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.30270174334500605
+    }
+  },
+  "normalization_19": {
+    "pass": true,
+    "detail": null
+  },
+  "normalization_20": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_blend_parity": {
+    "pass": true,
+    "detail": 0.0
+  },
+  "T2_Y42_parity": {
+    "pass": true,
+    "detail": 0.0
+  },
+  "features_range_23": {
+    "pass": true,
+    "detail": null
+  },
+  "features_range_24": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_final_schema": {
+    "pass": true,
+    "detail": null
+  },
+  "memory_T2_fit": {
+    "pass": true,
+    "detail": {
+      "available_gib": 7.093997955322266,
+      "required_gib": 4
+    }
+  },
+  "T2_model_path": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_model_schema": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_parameters": {
+    "pass": true,
+    "detail": {}
+  },
+  "schema_T2_Y_MATCH3_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "roundtrip_T2_Y_MATCH3_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "normalization_32": {
+    "pass": true,
+    "detail": null
+  },
+  "normalization_33": {
+    "pass": true,
+    "detail": null
+  },
+  "schema_T2_B_YMATCH3_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "roundtrip_T2_B_YMATCH3_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "memory_T3_feature_construction": {
+    "pass": true,
+    "detail": {
+      "available_gib": 7.003517150878906,
+      "required_gib": 5
+    }
+  },
+  "T3_train_dimensions": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_train_labels": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_valid_dimensions": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_valid_labels": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_disjoint": {
+    "pass": true,
+    "detail": null
+  },
+  "schema_T3_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "schema_R_RAW_T3_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "schema_T3_B_RAW_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_reference_Y42": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.2907146046863154
+    }
+  },
+  "T3_reference_R_RAW": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.28831564936198406
+    }
+  },
+  "T3_reference_B_RAW": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.292522177779355
+    }
+  },
+  "normalization_48": {
+    "pass": true,
+    "detail": null
+  },
+  "normalization_49": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_blend_parity": {
+    "pass": true,
+    "detail": 0.0
+  },
+  "T3_Y42_parity": {
+    "pass": true,
+    "detail": 0.0
+  },
+  "features_range_52": {
+    "pass": true,
+    "detail": null
+  },
+  "features_range_53": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_final_schema": {
+    "pass": true,
+    "detail": null
+  },
+  "memory_T3_fit": {
+    "pass": true,
+    "detail": {
+      "available_gib": 6.68902587890625,
+      "required_gib": 4
+    }
+  },
+  "T3_model_path": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_model_schema": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_parameters": {
+    "pass": true,
+    "detail": {}
+  },
+  "schema_T3_Y_MATCH3_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "roundtrip_T3_Y_MATCH3_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "normalization_61": {
+    "pass": true,
+    "detail": null
+  },
+  "normalization_62": {
+    "pass": true,
+    "detail": null
+  },
+  "schema_T3_B_YMATCH3_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "roundtrip_T3_B_YMATCH3_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "T23_disjoint": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_Y42_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.30110970565437917
+    }
+  },
+  "T2_Y42_reference_final": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.30110970565437917
+    }
+  },
+  "T2_R_RAW_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.29788491998417443
+    }
+  },
+  "T2_R_RAW_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_R_RAW_reference_final": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.29788491998417443
+    }
+  },
+  "T2_Y_MATCH3_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.29885224682717776
+    }
+  },
+  "T2_Y_MATCH3_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_B_RAW_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.30270174334500605
+    }
+  },
+  "T2_B_RAW_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_B_RAW_reference_final": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.30270174334500605
+    }
+  },
+  "T2_B_YMATCH3_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.3012465570932004
+    }
+  },
+  "T2_B_YMATCH3_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_Y42_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.2907146046863154
+    }
+  },
+  "T3_Y42_reference_final": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.2907146046863154
+    }
+  },
+  "T3_R_RAW_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.28831564936198406
+    }
+  },
+  "T3_R_RAW_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_R_RAW_reference_final": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.28831564936198406
+    }
+  },
+  "T3_Y_MATCH3_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.29271531160167824
+    }
+  },
+  "T3_Y_MATCH3_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_B_RAW_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.292522177779355
+    }
+  },
+  "T3_B_RAW_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_B_RAW_reference_final": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.292522177779355
+    }
+  },
+  "T3_B_YMATCH3_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.29328957535210615
+    }
+  },
+  "T3_B_YMATCH3_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T23_Y42_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.29592089348656114
+    }
+  },
+  "T23_Y42_reference_final": {
+    "pass": true,
+    "detail": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.29592089348656114
+    }
+  },
+  "T23_R_RAW_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.29310832878086523
+    }
+  },
+  "T23_R_RAW_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T23_R_RAW_reference_final": {
+    "pass": true,
+    "detail": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.29310832878086523
+    }
+  },
+  "T23_Y_MATCH3_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.29578893803691075
+    }
+  },
+  "T23_Y_MATCH3_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T23_B_RAW_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.2976205176953057
+    }
+  },
+  "T23_B_RAW_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T23_B_RAW_reference_final": {
+    "pass": true,
+    "detail": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.2976205176953057
+    }
+  },
+  "T23_B_YMATCH3_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.29727475501026346
+    }
+  },
+  "T23_B_YMATCH3_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_segment_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_segment_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T23_segment_ids": {
+    "pass": true,
+    "detail": null
+  }
+}

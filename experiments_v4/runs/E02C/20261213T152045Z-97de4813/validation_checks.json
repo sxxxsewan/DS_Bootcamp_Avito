@@ -1,0 +1,397 @@
+{
+  "independently_verified": {
+    "T2_R_RAW_key_label_day_alignment": {
+      "pass": true,
+      "details": true
+    },
+    "T2_R_NORM_key_label_day_alignment": {
+      "pass": true,
+      "details": true
+    },
+    "T2_champion_keys_labels_scores": {
+      "pass": true,
+      "details": true
+    },
+    "T3_R_RAW_key_label_day_alignment": {
+      "pass": true,
+      "details": true
+    },
+    "T3_R_NORM_key_label_day_alignment": {
+      "pass": true,
+      "details": true
+    },
+    "T3_champion_keys_labels_scores": {
+      "pass": true,
+      "details": true
+    },
+    "disjoint_searches": {
+      "pass": true,
+      "details": true
+    },
+    "T2_Champion_counts": {
+      "pass": true,
+      "details": {
+        "rows": 618995,
+        "search_groups": 18349,
+        "evaluated_groups": 5958,
+        "ndcg": 0.30110970565437917
+      }
+    },
+    "T2_Champion_control": {
+      "pass": true,
+      "details": 0.30110970565437917
+    },
+    "T2_R_RAW_counts": {
+      "pass": true,
+      "details": {
+        "rows": 618995,
+        "search_groups": 18349,
+        "evaluated_groups": 5958,
+        "ndcg": 0.29788491998417443
+      }
+    },
+    "T2_R_RAW_control": {
+      "pass": true,
+      "details": 0.29788491998417443
+    },
+    "T2_R_NORM_counts": {
+      "pass": true,
+      "details": {
+        "rows": 618995,
+        "search_groups": 18349,
+        "evaluated_groups": 5958,
+        "ndcg": 0.29946620095446147
+      }
+    },
+    "T2_R_NORM_control": {
+      "pass": true,
+      "details": 0.29946620095446147
+    },
+    "T2_evaluated_ids_identical": {
+      "pass": true,
+      "details": true
+    },
+    "T3_Champion_counts": {
+      "pass": true,
+      "details": {
+        "rows": 628634,
+        "search_groups": 18301,
+        "evaluated_groups": 5938,
+        "ndcg": 0.2907146046863154
+      }
+    },
+    "T3_Champion_control": {
+      "pass": true,
+      "details": 0.2907146046863154
+    },
+    "T3_R_RAW_counts": {
+      "pass": true,
+      "details": {
+        "rows": 628634,
+        "search_groups": 18301,
+        "evaluated_groups": 5938,
+        "ndcg": 0.28831564936198406
+      }
+    },
+    "T3_R_RAW_control": {
+      "pass": true,
+      "details": 0.28831564936198406
+    },
+    "T3_R_NORM_counts": {
+      "pass": true,
+      "details": {
+        "rows": 628634,
+        "search_groups": 18301,
+        "evaluated_groups": 5938,
+        "ndcg": 0.2876413466970562
+      }
+    },
+    "T3_R_NORM_control": {
+      "pass": true,
+      "details": 0.2876413466970562
+    },
+    "T3_evaluated_ids_identical": {
+      "pass": true,
+      "details": true
+    },
+    "T23_Champion_counts": {
+      "pass": true,
+      "details": {
+        "rows": 1247629,
+        "search_groups": 36650,
+        "evaluated_groups": 11896,
+        "ndcg": 0.29592089348656114
+      }
+    },
+    "T23_Champion_control": {
+      "pass": true,
+      "details": 0.29592089348656114
+    },
+    "T23_R_RAW_counts": {
+      "pass": true,
+      "details": {
+        "rows": 1247629,
+        "search_groups": 36650,
+        "evaluated_groups": 11896,
+        "ndcg": 0.29310832878086523
+      }
+    },
+    "T23_R_RAW_control": {
+      "pass": true,
+      "details": 0.29310832878086523
+    },
+    "T23_R_NORM_counts": {
+      "pass": true,
+      "details": {
+        "rows": 1247629,
+        "search_groups": 36650,
+        "evaluated_groups": 11896,
+        "ndcg": 0.2935637140193175
+      }
+    },
+    "T23_R_NORM_control": {
+      "pass": true,
+      "details": 0.2935637140193175
+    },
+    "T23_evaluated_ids_identical": {
+      "pass": true,
+      "details": true
+    },
+    "T2_Champion_normalized_finite_and_constant": {
+      "pass": true,
+      "details": {
+        "constant_searches": 127
+      }
+    },
+    "T2_Champion_normalization_order": {
+      "pass": true,
+      "details": true
+    },
+    "T2_R_RAW_normalized_finite_and_constant": {
+      "pass": true,
+      "details": {
+        "constant_searches": 127
+      }
+    },
+    "T2_R_RAW_normalization_order": {
+      "pass": true,
+      "details": true
+    },
+    "T2_R_NORM_normalized_finite_and_constant": {
+      "pass": true,
+      "details": {
+        "constant_searches": 127
+      }
+    },
+    "T2_R_NORM_normalization_order": {
+      "pass": true,
+      "details": true
+    },
+    "T2_blend_finite_aligned": {
+      "pass": true,
+      "details": true
+    },
+    "T3_Champion_normalized_finite_and_constant": {
+      "pass": true,
+      "details": {
+        "constant_searches": 123
+      }
+    },
+    "T3_Champion_normalization_order": {
+      "pass": true,
+      "details": true
+    },
+    "T3_R_RAW_normalized_finite_and_constant": {
+      "pass": true,
+      "details": {
+        "constant_searches": 123
+      }
+    },
+    "T3_R_RAW_normalization_order": {
+      "pass": true,
+      "details": true
+    },
+    "T3_R_NORM_normalized_finite_and_constant": {
+      "pass": true,
+      "details": {
+        "constant_searches": 123
+      }
+    },
+    "T3_R_NORM_normalization_order": {
+      "pass": true,
+      "details": true
+    },
+    "T3_blend_finite_aligned": {
+      "pass": true,
+      "details": true
+    },
+    "T2_B_RAW_evaluated_ids": {
+      "pass": true,
+      "details": true
+    },
+    "T2_B_NORM_evaluated_ids": {
+      "pass": true,
+      "details": true
+    },
+    "T3_B_RAW_evaluated_ids": {
+      "pass": true,
+      "details": true
+    },
+    "T3_B_NORM_evaluated_ids": {
+      "pass": true,
+      "details": true
+    },
+    "T23_B_RAW_evaluated_ids": {
+      "pass": true,
+      "details": true
+    },
+    "T23_B_NORM_evaluated_ids": {
+      "pass": true,
+      "details": true
+    },
+    "fold_days_unique_and_disjoint": {
+      "pass": true,
+      "details": {
+        "T2": [
+          2
+        ],
+        "T3": [
+          3
+        ]
+      }
+    },
+    "bootstrap_Champion_B_NORM_T2_partition": {
+      "pass": true,
+      "details": true
+    },
+    "bootstrap_Champion_B_NORM_T3_partition": {
+      "pass": true,
+      "details": true
+    },
+    "bootstrap_Champion_B_NORM_T23_partition": {
+      "pass": true,
+      "details": true
+    },
+    "bootstrap_Champion_B_RAW_T2_partition": {
+      "pass": true,
+      "details": true
+    },
+    "bootstrap_Champion_B_RAW_T3_partition": {
+      "pass": true,
+      "details": true
+    },
+    "bootstrap_Champion_B_RAW_T23_partition": {
+      "pass": true,
+      "details": true
+    },
+    "bootstrap_B_RAW_B_NORM_T2_partition": {
+      "pass": true,
+      "details": true
+    },
+    "bootstrap_B_RAW_B_NORM_T3_partition": {
+      "pass": true,
+      "details": true
+    },
+    "bootstrap_B_RAW_B_NORM_T23_partition": {
+      "pass": true,
+      "details": true
+    },
+    "nine_comparison_rows": {
+      "pass": true,
+      "details": true
+    },
+    "T2_champion_zero_count": {
+      "pass": true,
+      "details": 2111
+    },
+    "T2_R_RAW_zero_partition_overlap": {
+      "pass": true,
+      "details": true
+    },
+    "T2_R_NORM_zero_partition_overlap": {
+      "pass": true,
+      "details": true
+    },
+    "T2_B_RAW_zero_partition_overlap": {
+      "pass": true,
+      "details": true
+    },
+    "T2_B_NORM_zero_partition_overlap": {
+      "pass": true,
+      "details": true
+    },
+    "T2_SINGLE_POSITIVE_count": {
+      "pass": true,
+      "details": 3172
+    },
+    "T2_MULTIPLE_POSITIVES_count": {
+      "pass": true,
+      "details": 2786
+    },
+    "T3_champion_zero_count": {
+      "pass": true,
+      "details": 2158
+    },
+    "T3_R_RAW_zero_partition_overlap": {
+      "pass": true,
+      "details": true
+    },
+    "T3_R_NORM_zero_partition_overlap": {
+      "pass": true,
+      "details": true
+    },
+    "T3_B_RAW_zero_partition_overlap": {
+      "pass": true,
+      "details": true
+    },
+    "T3_B_NORM_zero_partition_overlap": {
+      "pass": true,
+      "details": true
+    },
+    "T3_SINGLE_POSITIVE_count": {
+      "pass": true,
+      "details": 3199
+    },
+    "T3_MULTIPLE_POSITIVES_count": {
+      "pass": true,
+      "details": 2739
+    },
+    "T23_champion_zero_count": {
+      "pass": true,
+      "details": 4269
+    },
+    "T23_R_RAW_zero_partition_overlap": {
+      "pass": true,
+      "details": true
+    },
+    "T23_R_NORM_zero_partition_overlap": {
+      "pass": true,
+      "details": true
+    },
+    "T23_B_RAW_zero_partition_overlap": {
+      "pass": true,
+      "details": true
+    },
+    "T23_B_NORM_zero_partition_overlap": {
+      "pass": true,
+      "details": true
+    },
+    "T23_SINGLE_POSITIVE_count": {
+      "pass": true,
+      "details": 6371
+    },
+    "T23_MULTIPLE_POSITIVES_count": {
+      "pass": true,
+      "details": 5525
+    }
+  },
+  "structural_guarantees": {
+    "fixed_weights": "0.8 Champion + 0.2 one regression model",
+    "normalization": "per complete search, population standard deviation, no labels",
+    "bootstrap": "core.bootstrap.compare once per comparison, stratified by day",
+    "no_training_or_other_inputs": true
+  },
+  "runtime_seconds": 158.1587741540061,
+  "peak_rss_kib": 626624,
+  "status": "PASS"
+}

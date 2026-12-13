@@ -1,0 +1,32 @@
+{
+  "Y42": {
+    "iterations": 700,
+    "learning_rate": 0.05,
+    "depth": 7,
+    "loss_function": "YetiRank",
+    "random_seed": 42,
+    "task_type": "CPU",
+    "thread_count": 4,
+    "allow_writing_files": false,
+    "use_best_model": false,
+    "verbose": false
+  },
+  "Y2026": {
+    "iterations": 700,
+    "learning_rate": 0.05,
+    "depth": 7,
+    "loss_function": "YetiRank",
+    "random_seed": 2026,
+    "task_type": "CPU",
+    "thread_count": 4,
+    "allow_writing_files": false,
+    "use_best_model": false,
+    "verbose": false
+  },
+  "differences": {
+    "random_seed": [
+      42,
+      2026
+    ]
+  }
+}

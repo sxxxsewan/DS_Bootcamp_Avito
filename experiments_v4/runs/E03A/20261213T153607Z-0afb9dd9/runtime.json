@@ -1,0 +1,25 @@
+{
+  "utc_start": "2026-12-13T15:36:07.870050+00:00",
+  "memory_checks": [
+    {
+      "phase": "before feature construction",
+      "available_gib": 7.826606750488281,
+      "required_gib": 4.5
+    },
+    {
+      "phase": "before training",
+      "available_gib": 6.818683624267578,
+      "required_gib": 4.0
+    }
+  ],
+  "raw_loading_seconds": 10.06515569199837,
+  "feature_construction_seconds": 33.88944872799766,
+  "frozen_parity_seconds": 2.276095213004737,
+  "training_seconds": 371.61872857900016,
+  "prediction_seconds": 15.570953428999928,
+  "evaluation_diagnostics_seconds": 10.666636998001195,
+  "utc_finish": "2026-12-13T15:43:38.753954+00:00",
+  "total_seconds": 450.88393678399734,
+  "peak_rss_kib": 1922424,
+  "peak_rss_mib": 1877.3671875
+}

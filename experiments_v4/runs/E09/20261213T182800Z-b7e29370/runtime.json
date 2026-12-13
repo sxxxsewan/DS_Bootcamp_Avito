@@ -1,0 +1,8 @@
+{
+  "training_seconds": {
+    "R_RAW": 210.4407901040031,
+    "R_MATCH3": 229.86779222099722
+  },
+  "total_seconds": 739.9423395920021,
+  "peak_rss_kib": 3041500
+}

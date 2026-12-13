@@ -1,0 +1,15 @@
+{
+  "champion": {
+    "rows": 618995,
+    "search_groups": 18349,
+    "evaluated_groups": 5958,
+    "ndcg": 0.30110970565437917
+  },
+  "Y07": {
+    "rows": 618995,
+    "search_groups": 18349,
+    "evaluated_groups": 5958,
+    "ndcg": 0.2949992442664538
+  },
+  "delta": -0.00611046138792537
+}

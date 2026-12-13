@@ -1,0 +1,62 @@
+{
+  "experiment": "S01",
+  "run_id": "20261213T154858Z-4839bd7c",
+  "technical_status": "PASS",
+  "formula": "0.80 * Z_Champion + 0.20 * Z_R_RAW",
+  "new_model_fit_calls": 1,
+  "original_files_overwritten": false,
+  "python": "3.14.10 (main, Nov  4 2026, 18:21:50) [GCC 16.2.1 20260810]",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "catboost": "1.2.10",
+  "model_paths": [
+    "models/Champion_full.cbm",
+    "models/R_RAW_full.cbm"
+  ],
+  "requested_parameters": {
+    "loss_function": "RMSE",
+    "iterations": 900,
+    "depth": 7,
+    "learning_rate": 0.05,
+    "l2_leaf_reg": 5.0,
+    "random_seed": 42,
+    "task_type": "CPU",
+    "thread_count": 4,
+    "allow_writing_files": false,
+    "use_best_model": false,
+    "verbose": false
+  },
+  "artifacts": [
+    "build_submission.py",
+    "pack_submission.py",
+    "submission.csv",
+    "submission-top10.txt",
+    "reference/champion.json",
+    "reference/e02c_regression_blend.py",
+    "reference/README.md",
+    "reference/e02a_normalized_gain.py",
+    "reference/e00.py",
+    "models/Champion_full.cbm",
+    "models/R_RAW_full.cbm",
+    "diagnostics/validation_checks.json",
+    "diagnostics/ranking_changes.json",
+    "diagnostics/model_parameters.json",
+    "diagnostics/Champion_repacked.txt",
+    "diagnostics/runtime.json",
+    "core/evaluation.py",
+    "core/folds.py",
+    "core/__init__.py",
+    "core/champion.py",
+    "predictions/R_RAW_test.csv.gz",
+    "predictions/B_RAW_components.csv.gz",
+    "inputs/test.csv.gz",
+    "inputs/sample_submission.csv",
+    "inputs/Champion_submission-top10.txt",
+    "inputs/train.csv",
+    "inputs/Champion_submission.csv"
+  ],
+  "final_hashes": {
+    "submission.csv": "d11c38a76c8c9f8170019f4a43156a73e445fdb9cf00dc32d4c66ff428d95fbd",
+    "submission-top10.txt": "bc31f683eb0dd4805925e91e77c8bd885753705fbcc029362cf3cc33f31364f7"
+  }
+}

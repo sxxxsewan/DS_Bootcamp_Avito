@@ -1,0 +1,3 @@
+comparison,mean_top10_overlap,identical_ordered_top10_fraction,changed_membership_fraction,changed_top1_fraction,mean_within_search_correlation,valid_correlation_searches,baseline_zero,challenger_zero,recovered_zero,newly_zero,both_zero,net_zero_reduction
+Y2026 versus Y42,0.8627727425310507,0.011413225914736489,0.8094998321584425,0.3324941255454851,0.9458433527206935,5934,2111,2132,241,262,1870,-21
+B_SEED2 versus B_RAW,0.9413897280966768,0.04984894259818731,0.5020140986908358,0.12437059415911379,0.9896921290650794,5934,2094,2071,121,98,1973,23

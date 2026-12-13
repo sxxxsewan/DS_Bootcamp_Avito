@@ -1,0 +1,717 @@
+{
+  "frozen_schema": {
+    "pass": true,
+    "detail": null
+  },
+  "memory_T2_feature_construction": {
+    "pass": true,
+    "detail": {
+      "available_gib": 8.073188781738281,
+      "required_gib": 5
+    }
+  },
+  "T2_train_dimensions": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_train_labels": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_valid_dimensions": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_valid_labels": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_disjoint": {
+    "pass": true,
+    "detail": null
+  },
+  "schema_T2_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "schema_R_RAW_T2_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "schema_T2_B_RAW_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_reference_Y42": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.30110970565437917
+    }
+  },
+  "T2_reference_R_RAW": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.29788491998417443
+    }
+  },
+  "T2_reference_B_RAW": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.30270174334500605
+    }
+  },
+  "normalization_13": {
+    "pass": true,
+    "detail": null
+  },
+  "normalization_14": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_blend_parity": {
+    "pass": true,
+    "detail": 0.0
+  },
+  "T2_R_RAW_parity": {
+    "pass": true,
+    "detail": 0.0
+  },
+  "T2_final_schema": {
+    "pass": true,
+    "detail": null
+  },
+  "memory_T2_fit": {
+    "pass": true,
+    "detail": {
+      "available_gib": 7.038337707519531,
+      "required_gib": 4
+    }
+  },
+  "T2_model_path": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_model_schema": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_objective_seed": {
+    "pass": true,
+    "detail": {
+      "nan_mode": "Min",
+      "eval_metric": "Poisson",
+      "iterations": 900,
+      "sampling_frequency": "PerTree",
+      "leaf_estimation_method": "Newton",
+      "random_score_type": "NormalWithModelSizeDecrease",
+      "grow_policy": "SymmetricTree",
+      "penalties_coefficient": 1,
+      "boosting_type": "Plain",
+      "model_shrink_mode": "Constant",
+      "feature_border_type": "GreedyLogSum",
+      "bayesian_matrix_reg": 0.1000000015,
+      "eval_fraction": 0,
+      "force_unit_auto_pair_weights": false,
+      "l2_leaf_reg": 5,
+      "random_strength": 1,
+      "rsm": 1,
+      "boost_from_average": false,
+      "model_size_reg": 0.5,
+      "pool_metainfo_options": {
+        "tags": {}
+      },
+      "subsample": 0.8000000119,
+      "use_best_model": false,
+      "random_seed": 42,
+      "depth": 7,
+      "posterior_sampling": false,
+      "border_count": 254,
+      "classes_count": 0,
+      "auto_class_weights": "None",
+      "sparse_features_conflict_fraction": 0,
+      "leaf_estimation_backtracking": "AnyImprovement",
+      "best_model_min_trees": 1,
+      "model_shrink_rate": 0,
+      "min_data_in_leaf": 1,
+      "loss_function": "Poisson",
+      "learning_rate": 0.05000000075,
+      "score_function": "Cosine",
+      "task_type": "CPU",
+      "leaf_estimation_iterations": 10,
+      "bootstrap_type": "MVS",
+      "max_leaves": 128
+    }
+  },
+  "T2_prediction_semantics": {
+    "pass": true,
+    "detail": {
+      "max_abs_error": 2.220446049250313e-16
+    }
+  },
+  "schema_T2_R_POISSON_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "roundtrip_T2_R_POISSON_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "normalization_25": {
+    "pass": true,
+    "detail": null
+  },
+  "normalization_26": {
+    "pass": true,
+    "detail": null
+  },
+  "normalization_27": {
+    "pass": true,
+    "detail": null
+  },
+  "schema_T2_B_MIX_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "roundtrip_T2_B_MIX_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "schema_T2_B_POISSON_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "roundtrip_T2_B_POISSON_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "memory_T3_feature_construction": {
+    "pass": true,
+    "detail": {
+      "available_gib": 7.138950347900391,
+      "required_gib": 5
+    }
+  },
+  "T3_train_dimensions": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_train_labels": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_valid_dimensions": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_valid_labels": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_disjoint": {
+    "pass": true,
+    "detail": null
+  },
+  "schema_T3_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "schema_R_RAW_T3_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "schema_T3_B_RAW_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_reference_Y42": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.2907146046863154
+    }
+  },
+  "T3_reference_R_RAW": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.28831564936198406
+    }
+  },
+  "T3_reference_B_RAW": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.292522177779355
+    }
+  },
+  "normalization_44": {
+    "pass": true,
+    "detail": null
+  },
+  "normalization_45": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_blend_parity": {
+    "pass": true,
+    "detail": 0.0
+  },
+  "T3_R_RAW_parity": {
+    "pass": true,
+    "detail": 0.0
+  },
+  "T3_final_schema": {
+    "pass": true,
+    "detail": null
+  },
+  "memory_T3_fit": {
+    "pass": true,
+    "detail": {
+      "available_gib": 6.337947845458984,
+      "required_gib": 4
+    }
+  },
+  "T3_model_path": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_model_schema": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_objective_seed": {
+    "pass": true,
+    "detail": {
+      "nan_mode": "Min",
+      "eval_metric": "Poisson",
+      "iterations": 900,
+      "sampling_frequency": "PerTree",
+      "leaf_estimation_method": "Newton",
+      "random_score_type": "NormalWithModelSizeDecrease",
+      "grow_policy": "SymmetricTree",
+      "penalties_coefficient": 1,
+      "boosting_type": "Plain",
+      "model_shrink_mode": "Constant",
+      "feature_border_type": "GreedyLogSum",
+      "bayesian_matrix_reg": 0.1000000015,
+      "eval_fraction": 0,
+      "force_unit_auto_pair_weights": false,
+      "l2_leaf_reg": 5,
+      "random_strength": 1,
+      "rsm": 1,
+      "boost_from_average": false,
+      "model_size_reg": 0.5,
+      "pool_metainfo_options": {
+        "tags": {}
+      },
+      "subsample": 0.8000000119,
+      "use_best_model": false,
+      "random_seed": 42,
+      "depth": 7,
+      "posterior_sampling": false,
+      "border_count": 254,
+      "classes_count": 0,
+      "auto_class_weights": "None",
+      "sparse_features_conflict_fraction": 0,
+      "leaf_estimation_backtracking": "AnyImprovement",
+      "best_model_min_trees": 1,
+      "model_shrink_rate": 0,
+      "min_data_in_leaf": 1,
+      "loss_function": "Poisson",
+      "learning_rate": 0.05000000075,
+      "score_function": "Cosine",
+      "task_type": "CPU",
+      "leaf_estimation_iterations": 10,
+      "bootstrap_type": "MVS",
+      "max_leaves": 128
+    }
+  },
+  "T3_prediction_semantics": {
+    "pass": true,
+    "detail": {
+      "max_abs_error": 1.1102230246251565e-16
+    }
+  },
+  "schema_T3_R_POISSON_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "roundtrip_T3_R_POISSON_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "normalization_56": {
+    "pass": true,
+    "detail": null
+  },
+  "normalization_57": {
+    "pass": true,
+    "detail": null
+  },
+  "normalization_58": {
+    "pass": true,
+    "detail": null
+  },
+  "schema_T3_B_MIX_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "roundtrip_T3_B_MIX_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "schema_T3_B_POISSON_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "roundtrip_T3_B_POISSON_oof.csv.gz": {
+    "pass": true,
+    "detail": null
+  },
+  "T23_disjoint": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_Y42_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.30110970565437917
+    }
+  },
+  "T2_Y42_reference_final": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.30110970565437917
+    }
+  },
+  "T2_R_RAW_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.29788491998417443
+    }
+  },
+  "T2_R_RAW_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_R_RAW_reference_final": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.29788491998417443
+    }
+  },
+  "T2_R_POISSON_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.2975719919835475
+    }
+  },
+  "T2_R_POISSON_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_B_RAW_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.30270174334500605
+    }
+  },
+  "T2_B_RAW_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_B_RAW_reference_final": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.30270174334500605
+    }
+  },
+  "T2_B_MIX_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.3026781344202107
+    }
+  },
+  "T2_B_MIX_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_B_POISSON_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.30299580786470837
+    }
+  },
+  "T2_B_POISSON_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_Y42_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.2907146046863154
+    }
+  },
+  "T3_Y42_reference_final": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.2907146046863154
+    }
+  },
+  "T3_R_RAW_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.28831564936198406
+    }
+  },
+  "T3_R_RAW_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_R_RAW_reference_final": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.28831564936198406
+    }
+  },
+  "T3_R_POISSON_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.2892627870998046
+    }
+  },
+  "T3_R_POISSON_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_B_RAW_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.292522177779355
+    }
+  },
+  "T3_B_RAW_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_B_RAW_reference_final": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.292522177779355
+    }
+  },
+  "T3_B_MIX_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.2923927199434908
+    }
+  },
+  "T3_B_MIX_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_B_POISSON_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.29234513068754747
+    }
+  },
+  "T3_B_POISSON_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T23_Y42_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.29592089348656114
+    }
+  },
+  "T23_Y42_reference_final": {
+    "pass": true,
+    "detail": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.29592089348656114
+    }
+  },
+  "T23_R_RAW_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.29310832878086523
+    }
+  },
+  "T23_R_RAW_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T23_R_RAW_reference_final": {
+    "pass": true,
+    "detail": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.29310832878086523
+    }
+  },
+  "T23_R_POISSON_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.29342437441464486
+    }
+  },
+  "T23_R_POISSON_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T23_B_RAW_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.2976205176953057
+    }
+  },
+  "T23_B_RAW_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T23_B_RAW_reference_final": {
+    "pass": true,
+    "detail": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.2976205176953057
+    }
+  },
+  "T23_B_MIX_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.2975440732935494
+    }
+  },
+  "T23_B_MIX_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T23_B_POISSON_evaluated": {
+    "pass": true,
+    "detail": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.29767942243448126
+    }
+  },
+  "T23_B_POISSON_evaluated_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_B_MIX_segment_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T2_B_POISSON_segment_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_B_MIX_segment_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T3_B_POISSON_segment_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T23_B_MIX_segment_ids": {
+    "pass": true,
+    "detail": null
+  },
+  "T23_B_POISSON_segment_ids": {
+    "pass": true,
+    "detail": null
+  }
+}

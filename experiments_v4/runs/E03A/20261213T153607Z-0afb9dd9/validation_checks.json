@@ -1,0 +1,487 @@
+{
+  "constructor": {
+    "status": "PASS",
+    "expected": {
+      "iterations": 700,
+      "learning_rate": 0.05,
+      "depth": 7,
+      "loss_function": "YetiRank",
+      "random_seed": 42,
+      "task_type": "CPU",
+      "thread_count": 4,
+      "allow_writing_files": false,
+      "use_best_model": false,
+      "verbose": false
+    },
+    "actual": {
+      "iterations": 700,
+      "learning_rate": 0.05,
+      "depth": 7,
+      "loss_function": "YetiRank",
+      "random_seed": 42,
+      "task_type": "CPU",
+      "thread_count": 4,
+      "allow_writing_files": false,
+      "use_best_model": false,
+      "verbose": false
+    }
+  },
+  "constructor_diff": {
+    "status": "PASS",
+    "expected": [
+      "learning_rate"
+    ],
+    "actual": [
+      "learning_rate"
+    ]
+  },
+  "frozen_schema": {
+    "status": "PASS",
+    "expected": "55 unique numeric features and 700 trees",
+    "actual": {
+      "features": 55,
+      "unique": 55,
+      "categorical": 0,
+      "trees": 700
+    }
+  },
+  "fold": {
+    "status": "PASS",
+    "expected": [
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "actual": [
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  "train_dimensions_days": {
+    "status": "PASS",
+    "expected": [
+      1346832,
+      39306,
+      [
+        0,
+        1
+      ]
+    ],
+    "actual": [
+      1346832,
+      39306,
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "train_targets_and_day_groups": {
+    "status": "PASS",
+    "expected": true,
+    "actual": true
+  },
+  "validation_dimensions_days": {
+    "status": "PASS",
+    "expected": [
+      618995,
+      18349,
+      [
+        2
+      ]
+    ],
+    "actual": [
+      618995,
+      18349,
+      [
+        2
+      ]
+    ]
+  },
+  "validation_targets_and_day_groups": {
+    "status": "PASS",
+    "expected": true,
+    "actual": true
+  },
+  "temporal_isolation": {
+    "status": "PASS",
+    "expected": true,
+    "actual": true
+  },
+  "baseline_schema": {
+    "status": "PASS",
+    "expected": [
+      "search_id",
+      "item_id",
+      "day",
+      "target",
+      "score"
+    ],
+    "actual": [
+      "search_id",
+      "item_id",
+      "day",
+      "target",
+      "score"
+    ]
+  },
+  "baseline_metric": {
+    "status": "PASS",
+    "expected": {
+      "rounded_ndcg": 0.30111,
+      "evaluated": 5958
+    },
+    "actual": {
+      "rounded_ndcg": 0.30111,
+      "evaluated": 5958
+    }
+  },
+  "validation_feature_schema": {
+    "status": "PASS",
+    "expected": [
+      "day",
+      "pctr",
+      "price",
+      "item_age_days",
+      "category",
+      "location_id",
+      "user_known",
+      "user_history_present",
+      "user_views_7d",
+      "user_item_views_7d",
+      "user_logcat_views_7d",
+      "user_item_hours_since_view",
+      "user_logcat_view_share_7d",
+      "user_logcat_hours_since_view",
+      "user_logcat_median_view_price_7d",
+      "price_vs_user_logcat_median_7d",
+      "log1p_price",
+      "log1p_item_age_days",
+      "price_missing",
+      "item_age_missing",
+      "pctr_rank_in_search",
+      "pctr_percentile_in_search",
+      "price_rank_in_search",
+      "price_vs_search_median",
+      "price_vs_search_mean",
+      "item_age_vs_search_median",
+      "pctr_minus_search_mean",
+      "pctr_vs_search_max",
+      "search_item_count",
+      "search_price_std",
+      "search_pctr_std",
+      "user_known_missing",
+      "user_history_present_missing",
+      "user_views_7d_missing",
+      "user_item_views_7d_missing",
+      "user_logcat_views_7d_missing",
+      "user_item_hours_since_view_missing",
+      "user_logcat_view_share_7d_missing",
+      "user_logcat_hours_since_view_missing",
+      "user_logcat_median_view_price_7d_missing",
+      "price_vs_user_logcat_median_7d_missing",
+      "has_recent_item_view",
+      "log1p_item_hours_since_view",
+      "log1p_logcat_hours_since_view",
+      "pctr_x_user_views",
+      "pctr_x_recent_item",
+      "price_x_user_preference",
+      "common_token_count",
+      "query_token_coverage",
+      "token_jaccard",
+      "idf_weighted_token_overlap",
+      "common_number_count",
+      "common_alnum_count",
+      "exact_normalized_match",
+      "text_prefix_char_similarity"
+    ],
+    "actual": [
+      "day",
+      "pctr",
+      "price",
+      "item_age_days",
+      "category",
+      "location_id",
+      "user_known",
+      "user_history_present",
+      "user_views_7d",
+      "user_item_views_7d",
+      "user_logcat_views_7d",
+      "user_item_hours_since_view",
+      "user_logcat_view_share_7d",
+      "user_logcat_hours_since_view",
+      "user_logcat_median_view_price_7d",
+      "price_vs_user_logcat_median_7d",
+      "log1p_price",
+      "log1p_item_age_days",
+      "price_missing",
+      "item_age_missing",
+      "pctr_rank_in_search",
+      "pctr_percentile_in_search",
+      "price_rank_in_search",
+      "price_vs_search_median",
+      "price_vs_search_mean",
+      "item_age_vs_search_median",
+      "pctr_minus_search_mean",
+      "pctr_vs_search_max",
+      "search_item_count",
+      "search_price_std",
+      "search_pctr_std",
+      "user_known_missing",
+      "user_history_present_missing",
+      "user_views_7d_missing",
+      "user_item_views_7d_missing",
+      "user_logcat_views_7d_missing",
+      "user_item_hours_since_view_missing",
+      "user_logcat_view_share_7d_missing",
+      "user_logcat_hours_since_view_missing",
+      "user_logcat_median_view_price_7d_missing",
+      "price_vs_user_logcat_median_7d_missing",
+      "has_recent_item_view",
+      "log1p_item_hours_since_view",
+      "log1p_logcat_hours_since_view",
+      "pctr_x_user_views",
+      "pctr_x_recent_item",
+      "price_x_user_preference",
+      "common_token_count",
+      "query_token_coverage",
+      "token_jaccard",
+      "idf_weighted_token_overlap",
+      "common_number_count",
+      "common_alnum_count",
+      "exact_normalized_match",
+      "text_prefix_char_similarity"
+    ]
+  },
+  "full_prediction_parity": {
+    "status": "PASS",
+    "expected": "618995 rows; zero differences above 1e-10",
+    "actual": {
+      "rows": 618995,
+      "exact_equal": 618995,
+      "max_abs_difference": 0.0,
+      "mean_abs_difference": 0.0,
+      "above_1e-10": 0
+    }
+  },
+  "pool_schema": {
+    "status": "PASS",
+    "expected": [
+      "day",
+      "pctr",
+      "price",
+      "item_age_days",
+      "category",
+      "location_id",
+      "user_known",
+      "user_history_present",
+      "user_views_7d",
+      "user_item_views_7d",
+      "user_logcat_views_7d",
+      "user_item_hours_since_view",
+      "user_logcat_view_share_7d",
+      "user_logcat_hours_since_view",
+      "user_logcat_median_view_price_7d",
+      "price_vs_user_logcat_median_7d",
+      "log1p_price",
+      "log1p_item_age_days",
+      "price_missing",
+      "item_age_missing",
+      "pctr_rank_in_search",
+      "pctr_percentile_in_search",
+      "price_rank_in_search",
+      "price_vs_search_median",
+      "price_vs_search_mean",
+      "item_age_vs_search_median",
+      "pctr_minus_search_mean",
+      "pctr_vs_search_max",
+      "search_item_count",
+      "search_price_std",
+      "search_pctr_std",
+      "user_known_missing",
+      "user_history_present_missing",
+      "user_views_7d_missing",
+      "user_item_views_7d_missing",
+      "user_logcat_views_7d_missing",
+      "user_item_hours_since_view_missing",
+      "user_logcat_view_share_7d_missing",
+      "user_logcat_hours_since_view_missing",
+      "user_logcat_median_view_price_7d_missing",
+      "price_vs_user_logcat_median_7d_missing",
+      "has_recent_item_view",
+      "log1p_item_hours_since_view",
+      "log1p_logcat_hours_since_view",
+      "pctr_x_user_views",
+      "pctr_x_recent_item",
+      "price_x_user_preference",
+      "common_token_count",
+      "query_token_coverage",
+      "token_jaccard",
+      "idf_weighted_token_overlap",
+      "common_number_count",
+      "common_alnum_count",
+      "exact_normalized_match",
+      "text_prefix_char_similarity"
+    ],
+    "actual": [
+      "day",
+      "pctr",
+      "price",
+      "item_age_days",
+      "category",
+      "location_id",
+      "user_known",
+      "user_history_present",
+      "user_views_7d",
+      "user_item_views_7d",
+      "user_logcat_views_7d",
+      "user_item_hours_since_view",
+      "user_logcat_view_share_7d",
+      "user_logcat_hours_since_view",
+      "user_logcat_median_view_price_7d",
+      "price_vs_user_logcat_median_7d",
+      "log1p_price",
+      "log1p_item_age_days",
+      "price_missing",
+      "item_age_missing",
+      "pctr_rank_in_search",
+      "pctr_percentile_in_search",
+      "price_rank_in_search",
+      "price_vs_search_median",
+      "price_vs_search_mean",
+      "item_age_vs_search_median",
+      "pctr_minus_search_mean",
+      "pctr_vs_search_max",
+      "search_item_count",
+      "search_price_std",
+      "search_pctr_std",
+      "user_known_missing",
+      "user_history_present_missing",
+      "user_views_7d_missing",
+      "user_item_views_7d_missing",
+      "user_logcat_views_7d_missing",
+      "user_item_hours_since_view_missing",
+      "user_logcat_view_share_7d_missing",
+      "user_logcat_hours_since_view_missing",
+      "user_logcat_median_view_price_7d_missing",
+      "price_vs_user_logcat_median_7d_missing",
+      "has_recent_item_view",
+      "log1p_item_hours_since_view",
+      "log1p_logcat_hours_since_view",
+      "pctr_x_user_views",
+      "pctr_x_recent_item",
+      "price_x_user_preference",
+      "common_token_count",
+      "query_token_coverage",
+      "token_jaccard",
+      "idf_weighted_token_overlap",
+      "common_number_count",
+      "common_alnum_count",
+      "exact_normalized_match",
+      "text_prefix_char_similarity"
+    ]
+  },
+  "effective_parameters": {
+    "status": "PASS",
+    "expected": "only learning_rate differs; frozen L2, schema, metadata and 700 trees",
+    "actual": {
+      "differences": {
+        "learning_rate": {
+          "champion": 0.05000000075,
+          "Y07": 0.0700000003
+        }
+      },
+      "L2": [
+        9.999999683e-21,
+        9.999999683e-21
+      ],
+      "threads": {
+        "champion": 4,
+        "Y07": 4
+      },
+      "trees": [
+        700,
+        700
+      ]
+    }
+  },
+  "oof_schema": {
+    "status": "PASS",
+    "expected": [
+      "search_id",
+      "item_id",
+      "day",
+      "target",
+      "score"
+    ],
+    "actual": [
+      "search_id",
+      "item_id",
+      "day",
+      "target",
+      "score"
+    ]
+  },
+  "oof_round_trip": {
+    "status": "PASS",
+    "expected": "exact score equality",
+    "actual": true
+  },
+  "evaluation_population": {
+    "status": "PASS",
+    "expected": "5958 matching searches",
+    "actual": 5958
+  },
+  "bootstrap_consistency": {
+    "status": "PASS",
+    "expected": "paired population and day summary consistent",
+    "actual": {
+      "groups": 5958,
+      "delta": -0.006110461387925358
+    }
+  },
+  "segment_population": {
+    "status": "PASS",
+    "expected": "all evaluated searches positive",
+    "actual": true
+  },
+  "segment_reconstruction": {
+    "status": "PASS",
+    "expected": "segments reconstruct metrics and delta",
+    "actual": [
+      {
+        "segment": "SINGLE_POSITIVE",
+        "searches": 3172,
+        "share": 0.5323934206109433,
+        "champion": 0.2735238295303915,
+        "Y07": 0.26819199149467304,
+        "delta": -0.005331838035718481,
+        "improved": 598,
+        "degraded": 625,
+        "unchanged": 1949,
+        "contribution": -0.0028386354899796948
+      },
+      {
+        "segment": "MULTIPLE_POSITIVE",
+        "searches": 2786,
+        "share": 0.46760657938905675,
+        "champion": 0.3325176019448633,
+        "Y07": 0.32552063902312595,
+        "delta": -0.006996962921737353,
+        "improved": 942,
+        "degraded": 1044,
+        "unchanged": 800,
+        "contribution": -0.003271825897945664
+      }
+    ]
+  }
+}

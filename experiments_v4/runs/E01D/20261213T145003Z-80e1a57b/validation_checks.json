@@ -1,0 +1,238 @@
+{
+  "source_windows_exact": {
+    "pass": true,
+    "detail": ""
+  },
+  "history_no_target_or_test_sources": {
+    "pass": true,
+    "detail": "Counts built only from projected train identifiers and day"
+  },
+  "train_identifiers_2": {
+    "pass": true,
+    "detail": ""
+  },
+  "train_identifiers_3": {
+    "pass": true,
+    "detail": ""
+  },
+  "train_identifiers_4": {
+    "pass": true,
+    "detail": ""
+  },
+  "train_identifiers_5": {
+    "pass": true,
+    "detail": ""
+  },
+  "train_identifiers_6": {
+    "pass": true,
+    "detail": ""
+  },
+  "train_identifiers_7": {
+    "pass": true,
+    "detail": ""
+  },
+  "train_identifiers_8": {
+    "pass": true,
+    "detail": ""
+  },
+  "train_identifiers_9": {
+    "pass": true,
+    "detail": ""
+  },
+  "train_identifiers_10": {
+    "pass": true,
+    "detail": ""
+  },
+  "train_identifiers_11": {
+    "pass": true,
+    "detail": ""
+  },
+  "train_identifiers_12": {
+    "pass": true,
+    "detail": ""
+  },
+  "train_identifiers_13": {
+    "pass": true,
+    "detail": ""
+  },
+  "train_identifiers_14": {
+    "pass": true,
+    "detail": ""
+  },
+  "counts_valid_15": {
+    "pass": true,
+    "detail": ""
+  },
+  "counts_valid_16": {
+    "pass": true,
+    "detail": ""
+  },
+  "test_identifiers_17": {
+    "pass": true,
+    "detail": ""
+  },
+  "test_day_range_18": {
+    "pass": true,
+    "detail": ""
+  },
+  "counts_valid_19": {
+    "pass": true,
+    "detail": ""
+  },
+  "test_identifiers_20": {
+    "pass": true,
+    "detail": ""
+  },
+  "test_day_range_21": {
+    "pass": true,
+    "detail": ""
+  },
+  "counts_valid_22": {
+    "pass": true,
+    "detail": ""
+  },
+  "test_identifiers_23": {
+    "pass": true,
+    "detail": ""
+  },
+  "test_day_range_24": {
+    "pass": true,
+    "detail": ""
+  },
+  "counts_valid_25": {
+    "pass": true,
+    "detail": ""
+  },
+  "test_identifiers_26": {
+    "pass": true,
+    "detail": ""
+  },
+  "test_day_range_27": {
+    "pass": true,
+    "detail": ""
+  },
+  "counts_valid_28": {
+    "pass": true,
+    "detail": ""
+  },
+  "coverage_T2": {
+    "pass": true,
+    "detail": ""
+  },
+  "coverage_T3": {
+    "pass": true,
+    "detail": ""
+  },
+  "coverage_T23": {
+    "pass": true,
+    "detail": ""
+  },
+  "coverage_TEST_D8": {
+    "pass": true,
+    "detail": ""
+  },
+  "coverage_TEST_D9": {
+    "pass": true,
+    "detail": ""
+  },
+  "coverage_TEST_D10": {
+    "pass": true,
+    "detail": ""
+  },
+  "coverage_TEST_D11": {
+    "pass": true,
+    "detail": ""
+  },
+  "coverage_TEST_D12": {
+    "pass": true,
+    "detail": ""
+  },
+  "coverage_TEST_ALL": {
+    "pass": true,
+    "detail": ""
+  },
+  "t23_candidates": {
+    "pass": true,
+    "detail": ""
+  },
+  "test_totals": {
+    "pass": true,
+    "detail": ""
+  },
+  "bucket_partition_T2": {
+    "pass": true,
+    "detail": ""
+  },
+  "bucket_partition_T3": {
+    "pass": true,
+    "detail": ""
+  },
+  "bucket_partition_T23": {
+    "pass": true,
+    "detail": ""
+  },
+  "bucket_partition_TEST_ALL": {
+    "pass": true,
+    "detail": ""
+  },
+  "T2_prediction_valid": {
+    "pass": true,
+    "detail": ""
+  },
+  "T2_unique_pred_keys": {
+    "pass": true,
+    "detail": ""
+  },
+  "T2_unique_raw_keys": {
+    "pass": true,
+    "detail": ""
+  },
+  "T2_candidate_alignment": {
+    "pass": true,
+    "detail": "raw=618995 pred=618995 joined=618995"
+  },
+  "T3_prediction_valid": {
+    "pass": true,
+    "detail": ""
+  },
+  "T3_unique_pred_keys": {
+    "pass": true,
+    "detail": ""
+  },
+  "T3_unique_raw_keys": {
+    "pass": true,
+    "detail": ""
+  },
+  "T3_candidate_alignment": {
+    "pass": true,
+    "detail": "raw=628634 pred=628634 joined=628634"
+  },
+  "evaluated_searches": {
+    "pass": true,
+    "detail": "{'T2': 5958, 'T3': 5938}"
+  },
+  "zero_ndcg_t23": {
+    "pass": true,
+    "detail": "{'T2': 2111, 'T3': 2158}"
+  },
+  "single_positive_t23": {
+    "pass": true,
+    "detail": "{'T2': 3172, 'T3': 3199}"
+  },
+  "T2_positive_partitions": {
+    "pass": true,
+    "detail": ""
+  },
+  "T3_positive_partitions": {
+    "pass": true,
+    "detail": ""
+  },
+  "T23_positive_partitions": {
+    "pass": true,
+    "detail": ""
+  },
+  "no_existing_artifacts_overwritten": {
+    "pass": true,
+    "detail": "Unique run directory created exclusively; runner must not preexist."
+  }
+}

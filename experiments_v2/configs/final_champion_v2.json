@@ -1,0 +1,16 @@
+{
+  "architecture": "CatBoostRanker",
+  "loss_function": "YetiRank",
+  "depth": 7,
+  "learning_rate": 0.05,
+  "iterations": 700,
+  "random_seed": 42,
+  "feature_set": "Champion D + group features",
+  "source_model": "/home/ewvn/ForGitHubProjects/DSB/models/catboost_ranker_full.cbm",
+  "independent_v2_copy": "/home/ewvn/ForGitHubProjects/DSB/experiments_v2/models/catboost_ranker_v2_champion.cbm",
+  "submission": "/home/ewvn/ForGitHubProjects/DSB/experiments_v2/submission_v2.csv",
+  "packed_submission": "/home/ewvn/ForGitHubProjects/DSB/experiments_v2/submission_v2-top10.txt",
+  "decision": "Champion preserved; no unambiguous statistically confirmed improvement justified replacement.",
+  "pair_count": 979632,
+  "pair_check": "complete and unique"
+}

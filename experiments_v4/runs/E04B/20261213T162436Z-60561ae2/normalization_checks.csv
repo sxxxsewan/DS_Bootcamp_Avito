@@ -1,0 +1,9 @@
+fold,component,constant_searches,ordering_violations,unequal_ties
+T2,Y42,127,0,0
+T2,Y2026,127,0,0
+T2,R_RAW,127,0,0
+T3,Y42,123,0,0
+T3,R_RAW,123,0,0
+T3,Y42,123,0,0
+T3,Y2026,123,0,0
+T3,R_RAW,123,0,0

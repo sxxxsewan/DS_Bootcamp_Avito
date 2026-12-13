@@ -1,0 +1,399 @@
+{
+  "constructor": {
+    "status": "PASS",
+    "actual": {
+      "iterations": 700,
+      "learning_rate": 0.05,
+      "depth": 7,
+      "loss_function": "YetiRank",
+      "random_seed": 42,
+      "task_type": "CPU",
+      "thread_count": 4,
+      "allow_writing_files": false,
+      "use_best_model": false,
+      "verbose": false
+    }
+  },
+  "constructor_difference": {
+    "status": "PASS",
+    "actual": {
+      "random_seed": [
+        42,
+        2026
+      ]
+    }
+  },
+  "frozen_schema": {
+    "status": "PASS",
+    "actual": {
+      "features": 55,
+      "trees": 700
+    }
+  },
+  "fold": {
+    "status": "PASS",
+    "actual": [
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  "memory_before feature construction": {
+    "status": "PASS",
+    "actual": 6.255043029785156
+  },
+  "train_dimensions": {
+    "status": "PASS",
+    "actual": [
+      1346832,
+      39306,
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "train_labels": {
+    "status": "PASS",
+    "actual": null
+  },
+  "validation_dimensions": {
+    "status": "PASS",
+    "actual": [
+      618995,
+      18349,
+      [
+        2
+      ]
+    ]
+  },
+  "validation_labels": {
+    "status": "PASS",
+    "actual": null
+  },
+  "temporal_isolation": {
+    "status": "PASS",
+    "actual": null
+  },
+  "schema_T2_oof.csv.gz": {
+    "status": "PASS",
+    "actual": [
+      "search_id",
+      "item_id",
+      "day",
+      "target",
+      "score"
+    ]
+  },
+  "schema_R_RAW_T2_oof.csv.gz": {
+    "status": "PASS",
+    "actual": [
+      "search_id",
+      "item_id",
+      "day",
+      "target",
+      "score"
+    ]
+  },
+  "Y42_control": {
+    "status": "PASS",
+    "actual": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.30110970565437917
+    }
+  },
+  "R_RAW_control": {
+    "status": "PASS",
+    "actual": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.29788491998417443
+    }
+  },
+  "normalization_14": {
+    "status": "PASS",
+    "actual": {
+      "constant_rows": 127
+    }
+  },
+  "normalization_15": {
+    "status": "PASS",
+    "actual": {
+      "constant_rows": 127
+    }
+  },
+  "B_RAW_control": {
+    "status": "PASS",
+    "actual": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.30270174334500605
+    }
+  },
+  "validation_schema": {
+    "status": "PASS",
+    "actual": null
+  },
+  "full_prediction_parity": {
+    "status": "PASS",
+    "actual": {
+      "rows": 618995,
+      "exact_equal": 618995,
+      "max_abs_difference": 0.0,
+      "mean_abs_difference": 0.0,
+      "above_1e-10": 0
+    }
+  },
+  "pool_schema": {
+    "status": "PASS",
+    "actual": null
+  },
+  "memory_before training": {
+    "status": "PASS",
+    "actual": 7.3071136474609375
+  },
+  "effective_parameters": {
+    "status": "PASS",
+    "actual": {
+      "random_seed": {
+        "Y42": 42,
+        "Y2026": 2026
+      }
+    }
+  },
+  "schema_T2_Y2026_oof.csv.gz": {
+    "status": "PASS",
+    "actual": [
+      "search_id",
+      "item_id",
+      "day",
+      "target",
+      "score"
+    ]
+  },
+  "Y2026_roundtrip": {
+    "status": "PASS",
+    "actual": null
+  },
+  "normalization_24": {
+    "status": "PASS",
+    "actual": {
+      "constant_rows": 127
+    }
+  },
+  "schema_T2_Y_AVG2_oof.csv.gz": {
+    "status": "PASS",
+    "actual": [
+      "search_id",
+      "item_id",
+      "day",
+      "target",
+      "score"
+    ]
+  },
+  "Y_AVG2_roundtrip": {
+    "status": "PASS",
+    "actual": null
+  },
+  "schema_T2_B_RAW_oof.csv.gz": {
+    "status": "PASS",
+    "actual": [
+      "search_id",
+      "item_id",
+      "day",
+      "target",
+      "score"
+    ]
+  },
+  "B_RAW_roundtrip": {
+    "status": "PASS",
+    "actual": null
+  },
+  "schema_T2_B_SEED2_oof.csv.gz": {
+    "status": "PASS",
+    "actual": [
+      "search_id",
+      "item_id",
+      "day",
+      "target",
+      "score"
+    ]
+  },
+  "B_SEED2_roundtrip": {
+    "status": "PASS",
+    "actual": null
+  },
+  "Y2026_evaluated": {
+    "status": "PASS",
+    "actual": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.2988936050186846
+    }
+  },
+  "Y_AVG2_evaluated": {
+    "status": "PASS",
+    "actual": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.3021535940179289
+    }
+  },
+  "B_RAW_evaluated": {
+    "status": "PASS",
+    "actual": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.30270174334500605
+    }
+  },
+  "B_SEED2_evaluated": {
+    "status": "PASS",
+    "actual": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.3045319170258822
+    }
+  },
+  "evaluated_ids": {
+    "status": "PASS",
+    "actual": null
+  },
+  "bootstrap_B_SEED2 minus B_RAW": {
+    "status": "PASS",
+    "actual": {
+      "groups": 5958,
+      "baseline": 0.30270174334500605,
+      "challenger": 0.3045319170258823,
+      "delta": 0.0018301736808761944,
+      "absolute_delta": 0.0018301736808761944,
+      "improved": 1017,
+      "degraded": 973,
+      "unchanged": 3968,
+      "ci95": [
+        -0.00010780400480194871,
+        0.00377490656065539
+      ],
+      "by_day": {
+        "2": {
+          "groups": 5958,
+          "baseline": 0.30270174334500605,
+          "challenger": 0.3045319170258823,
+          "delta": 0.0018301736808761944,
+          "absolute_delta": 0.0018301736808761944,
+          "improved": 1017,
+          "degraded": 973,
+          "unchanged": 3968,
+          "ci95": [
+            -0.00010780400480194871,
+            0.00377490656065539
+          ]
+        }
+      },
+      "repetitions": 10000,
+      "seed": 42
+    }
+  },
+  "bootstrap_Y_AVG2 minus Y42": {
+    "status": "PASS",
+    "actual": {
+      "groups": 5958,
+      "baseline": 0.30110970565437917,
+      "challenger": 0.3021535940179289,
+      "delta": 0.0010438883635498135,
+      "absolute_delta": 0.0010438883635498135,
+      "improved": 1167,
+      "degraded": 1118,
+      "unchanged": 3673,
+      "ci95": [
+        -0.0013119067210091639,
+        0.0033910371487347653
+      ],
+      "by_day": {
+        "2": {
+          "groups": 5958,
+          "baseline": 0.30110970565437917,
+          "challenger": 0.3021535940179289,
+          "delta": 0.0010438883635498135,
+          "absolute_delta": 0.0010438883635498135,
+          "improved": 1167,
+          "degraded": 1118,
+          "unchanged": 3673,
+          "ci95": [
+            -0.0013119067210091639,
+            0.0033910371487347653
+          ]
+        }
+      },
+      "repetitions": 10000,
+      "seed": 42
+    }
+  },
+  "bootstrap_Y2026 minus Y42": {
+    "status": "PASS",
+    "actual": {
+      "groups": 5958,
+      "baseline": 0.30110970565437917,
+      "challenger": 0.29889360501868456,
+      "delta": -0.0022161006356945265,
+      "absolute_delta": 0.0022161006356945265,
+      "improved": 1484,
+      "degraded": 1541,
+      "unchanged": 2933,
+      "ci95": [
+        -0.0057246839840563194,
+        0.0012405172615581974
+      ],
+      "by_day": {
+        "2": {
+          "groups": 5958,
+          "baseline": 0.30110970565437917,
+          "challenger": 0.29889360501868456,
+          "delta": -0.0022161006356945265,
+          "absolute_delta": 0.0022161006356945265,
+          "improved": 1484,
+          "degraded": 1541,
+          "unchanged": 2933,
+          "ci95": [
+            -0.0057246839840563194,
+            0.0012405172615581974
+          ]
+        }
+      },
+      "repetitions": 10000,
+      "seed": 42
+    }
+  },
+  "segment_SINGLE_POSITIVE": {
+    "status": "PASS",
+    "actual": 3172
+  },
+  "segment_MULTIPLE_POSITIVE": {
+    "status": "PASS",
+    "actual": 2786
+  },
+  "segment_reconstruction": {
+    "status": "PASS",
+    "actual": null
+  },
+  "zero_complementarity_Y2026": {
+    "status": "PASS",
+    "actual": null
+  },
+  "zero_complementarity_B_SEED2": {
+    "status": "PASS",
+    "actual": null
+  }
+}

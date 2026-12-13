@@ -1,0 +1,242 @@
+{
+  "T2_schema_Y42": {
+    "pass": true,
+    "details": null
+  },
+  "T2_temporal": {
+    "pass": true,
+    "details": null
+  },
+  "T2_schema_R_RAW": {
+    "pass": true,
+    "details": null
+  },
+  "T2_alignment_R_RAW": {
+    "pass": true,
+    "details": null
+  },
+  "T2_schema_B_RAW": {
+    "pass": true,
+    "details": null
+  },
+  "T2_alignment_B_RAW": {
+    "pass": true,
+    "details": null
+  },
+  "normalization_6": {
+    "pass": true,
+    "details": null
+  },
+  "normalization_7": {
+    "pass": true,
+    "details": null
+  },
+  "T2_reconstruction": {
+    "pass": true,
+    "details": 0.0
+  },
+  "T2_roundtrip": {
+    "pass": true,
+    "details": null
+  },
+  "T3_schema_Y42": {
+    "pass": true,
+    "details": null
+  },
+  "T3_temporal": {
+    "pass": true,
+    "details": null
+  },
+  "T3_schema_R_RAW": {
+    "pass": true,
+    "details": null
+  },
+  "T3_alignment_R_RAW": {
+    "pass": true,
+    "details": null
+  },
+  "T3_schema_B_RAW": {
+    "pass": true,
+    "details": null
+  },
+  "T3_alignment_B_RAW": {
+    "pass": true,
+    "details": null
+  },
+  "normalization_16": {
+    "pass": true,
+    "details": null
+  },
+  "normalization_17": {
+    "pass": true,
+    "details": null
+  },
+  "T3_reconstruction": {
+    "pass": true,
+    "details": 0.0
+  },
+  "T3_roundtrip": {
+    "pass": true,
+    "details": null
+  },
+  "disjoint_searches": {
+    "pass": true,
+    "details": null
+  },
+  "T2_Y42_dimensions": {
+    "pass": true,
+    "details": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.30110970565437917
+    }
+  },
+  "T2_Y42_reference": {
+    "pass": true,
+    "details": 0.30110970565437917
+  },
+  "T2_R_RAW_dimensions": {
+    "pass": true,
+    "details": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.29788491998417443
+    }
+  },
+  "T2_R_RAW_reference": {
+    "pass": true,
+    "details": 0.29788491998417443
+  },
+  "T2_B_RAW_dimensions": {
+    "pass": true,
+    "details": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.30270174334500605
+    }
+  },
+  "T2_B_RAW_reference": {
+    "pass": true,
+    "details": 0.30270174334500605
+  },
+  "T2_B_R35_dimensions": {
+    "pass": true,
+    "details": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.3035242596481202
+    }
+  },
+  "T3_Y42_dimensions": {
+    "pass": true,
+    "details": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.2907146046863154
+    }
+  },
+  "T3_Y42_reference": {
+    "pass": true,
+    "details": 0.2907146046863154
+  },
+  "T3_R_RAW_dimensions": {
+    "pass": true,
+    "details": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.28831564936198406
+    }
+  },
+  "T3_R_RAW_reference": {
+    "pass": true,
+    "details": 0.28831564936198406
+  },
+  "T3_B_RAW_dimensions": {
+    "pass": true,
+    "details": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.292522177779355
+    }
+  },
+  "T3_B_RAW_reference": {
+    "pass": true,
+    "details": 0.292522177779355
+  },
+  "T3_B_R35_dimensions": {
+    "pass": true,
+    "details": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.29213508849947695
+    }
+  },
+  "T23_Y42_dimensions": {
+    "pass": true,
+    "details": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.29592089348656114
+    }
+  },
+  "T23_Y42_reference": {
+    "pass": true,
+    "details": 0.29592089348656114
+  },
+  "T23_R_RAW_dimensions": {
+    "pass": true,
+    "details": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.29310832878086523
+    }
+  },
+  "T23_R_RAW_reference": {
+    "pass": true,
+    "details": 0.29310832878086523
+  },
+  "T23_B_RAW_dimensions": {
+    "pass": true,
+    "details": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.2976205176953057
+    }
+  },
+  "T23_B_RAW_reference": {
+    "pass": true,
+    "details": 0.2976205176953057
+  },
+  "T23_B_R35_dimensions": {
+    "pass": true,
+    "details": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.29783924802399075
+    }
+  },
+  "T2_paired_ids": {
+    "pass": true,
+    "details": null
+  },
+  "T3_paired_ids": {
+    "pass": true,
+    "details": null
+  },
+  "T23_paired_ids": {
+    "pass": true,
+    "details": null
+  }
+}

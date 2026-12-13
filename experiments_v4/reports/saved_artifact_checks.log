@@ -1,0 +1,6 @@
+Saved T2 CBM: 700 trees, identical ordered features and effective parameters to full Champion
+Saved model and read-only input hashes match recorded provenance
+T2: saved OOF keys, labels, scores and recomputed aggregate verified
+T3: saved OOF keys, labels, scores and recomputed aggregate verified
+T4: saved OOF keys, labels, scores and recomputed aggregate verified
+All six saved per-search artifacts match aggregate counts and NDCG

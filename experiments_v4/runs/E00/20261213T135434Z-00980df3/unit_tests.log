@@ -1,0 +1,23 @@
+test_at_boundary (test_e00.Metric.test_at_boundary) ... ok
+test_bad_score (test_e00.Metric.test_bad_score) ... ok
+test_bootstrap_nondegenerate (test_e00.Metric.test_bootstrap_nondegenerate) ... ok
+test_compare_nonzero_stratified (test_e00.Metric.test_compare_nonzero_stratified) ... ok
+test_duplicate (test_e00.Metric.test_duplicate) ... ok
+test_extra (test_e00.Metric.test_extra) ... ok
+test_folds (test_e00.Metric.test_folds) ... ok
+test_leading_zero (test_e00.Metric.test_leading_zero) ... ok
+test_lexical_ties (test_e00.Metric.test_lexical_ties) ... ok
+test_linear_mixed_short (test_e00.Metric.test_linear_mixed_short) ... ok
+test_macro (test_e00.Metric.test_macro) ... ok
+test_missing (test_e00.Metric.test_missing) ... ok
+test_outside_top10 (test_e00.Metric.test_outside_top10) ... ok
+test_perfect (test_e00.Metric.test_perfect) ... ok
+test_permutation (test_e00.Metric.test_permutation) ... ok
+test_reversed (test_e00.Metric.test_reversed) ... ok
+test_single_positive (test_e00.Metric.test_single_positive) ... ok
+test_zero (test_e00.Metric.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.297s
+
+OK

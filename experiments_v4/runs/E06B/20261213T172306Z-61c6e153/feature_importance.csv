@@ -1,0 +1,7 @@
+fold,feature,importance
+T2,compact_query_containment,0.10646608051884615
+T2,ordered_bigram_coverage,0.6187526093345102
+T2,ordered_subsequence_match,0.07513177760525834
+T3,compact_query_containment,0.1105259948012257
+T3,ordered_bigram_coverage,0.7260586970132417
+T3,ordered_subsequence_match,0.047912287337911356

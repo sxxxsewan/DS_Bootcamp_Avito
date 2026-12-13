@@ -1,0 +1,142 @@
+{
+  "status": "FAIL",
+  "run_id": "20261213T135434Z-00980df3",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "catboost": "1.2.10",
+  "python": "3.14.10 (main, Nov  4 2026, 18:21:50) [GCC 16.2.1 20260810]",
+  "python_hash_seed": "42",
+  "training_seconds": 384.6419268469981,
+  "memory_checks": [
+    {
+      "phase": "legacy label and candidate validation",
+      "available_gib": 7.740943908691406,
+      "required_headroom_gib": 2.5
+    },
+    {
+      "phase": "T3 feature parity",
+      "available_gib": 7.352081298828125,
+      "required_headroom_gib": 2.0
+    },
+    {
+      "phase": "T4 feature parity",
+      "available_gib": 7.086082458496094,
+      "required_headroom_gib": 2.0
+    },
+    {
+      "phase": "T2 load + feature construction",
+      "available_gib": 7.2813262939453125,
+      "required_headroom_gib": 4.5
+    },
+    {
+      "phase": "T2 CatBoost fit",
+      "available_gib": 6.376827239990234,
+      "required_headroom_gib": 4.0
+    }
+  ],
+  "metrics": {
+    "T3": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.2907146046863154,
+      "expected_ndcg": 0.290715,
+      "difference": -3.953136846202021e-07
+    },
+    "T4": {
+      "rows": 646811,
+      "search_groups": 19084,
+      "evaluated_groups": 6397,
+      "ndcg": 0.29993661051938175,
+      "expected_ndcg": 0.299937,
+      "difference": -3.8948061825694325e-07
+    },
+    "T34": {
+      "rows": 1275445,
+      "search_groups": 37385,
+      "evaluated_groups": 12335,
+      "ndcg": 0.2954971884977564,
+      "expected_ndcg": 0.295497,
+      "difference": 1.8849775640372712e-07
+    }
+  },
+  "parity": {
+    "T3": {
+      "rows": 4470,
+      "groups": 128,
+      "exact_ranking_groups": 128,
+      "ranking_position_agreement": 1.0,
+      "max_abs_score_difference": 0.0,
+      "mean_abs_score_difference": 0.0
+    },
+    "T4": {
+      "rows": 4507,
+      "groups": 128,
+      "exact_ranking_groups": 128,
+      "ranking_position_agreement": 1.0,
+      "max_abs_score_difference": 0.0,
+      "mean_abs_score_difference": 0.0
+    }
+  },
+  "unit_tests": 18,
+  "train_csv": {
+    "path": "data/train.csv",
+    "bytes": 731396429,
+    "sha256": "e3ab95397608c42989a577a8b0016dc300b49f9e192aec96e2468edf3d6f36b0"
+  },
+  "bootstrap_self_comparison": {
+    "groups": 12335,
+    "baseline": 0.2954971884977564,
+    "challenger": 0.2954971884977564,
+    "delta": 0.0,
+    "absolute_delta": 0.0,
+    "improved": 0,
+    "degraded": 0,
+    "unchanged": 12335,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "by_day": {
+      "3": {
+        "groups": 5938,
+        "baseline": 0.2907146046863154,
+        "challenger": 0.2907146046863154,
+        "delta": 0.0,
+        "absolute_delta": 0.0,
+        "improved": 0,
+        "degraded": 0,
+        "unchanged": 5938,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "4": {
+        "groups": 6397,
+        "baseline": 0.29993661051938175,
+        "challenger": 0.29993661051938175,
+        "delta": 0.0,
+        "absolute_delta": 0.0,
+        "improved": 0,
+        "degraded": 0,
+        "unchanged": 6397,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "repetitions": 10000,
+    "seed": 42
+  },
+  "smoke": {
+    "groups": 24,
+    "rows": 693,
+    "feature_count": 55
+  },
+  "reason": "T2 model differs from Champion recipe",
+  "execution_seconds": 497.4554714479964,
+  "peak_rss_mib": 2160.375,
+  "artifact_bytes_excluding_summary": 36609565
+}

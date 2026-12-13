@@ -1,0 +1,27 @@
+{
+  "warnings": [
+    "pandas emitted a deprecation warning for the required float_precision argument; round_trip was explicitly requested."
+  ],
+  "metrics": {
+    "T2": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "ndcg": 0.30270174334500605
+    },
+    "T3": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "ndcg": 0.292522177779355
+    },
+    "T23": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "ndcg": 0.2976205176953057
+    }
+  },
+  "disjoint_search_ids": true,
+  "all_assertions_passed": true
+}

@@ -1,0 +1,5 @@
+# Versions observed in the existing local Python 3.14 environment; clean install untested.
+numpy==2.5.5
+pandas==3.1.2
+catboost==1.2.10
+scikit-learn==1.10.0

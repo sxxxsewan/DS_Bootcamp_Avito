@@ -1,0 +1,25 @@
+{
+  "start_utc": "2026-12-13T16:49:28.169417+00:00",
+  "control_seconds": 40.85334637699998,
+  "memory_checks": [
+    {
+      "phase": "before full feature construction",
+      "available_bytes": 8534831104,
+      "required_bytes": 7516192768
+    },
+    {
+      "phase": "before fit",
+      "available_bytes": 8684699648,
+      "required_bytes": 4294967296
+    }
+  ],
+  "data_loading_seconds": 13.13763658300013,
+  "feature_construction_seconds": 75.70321602000331,
+  "training_seconds": 911.8056439060019,
+  "inference_seconds": 6.305994580994593,
+  "blending_seconds": 60.69282417299837,
+  "packing_seconds": 12.05949605799833,
+  "end_utc": "2026-12-13T17:08:14.779717+00:00",
+  "total_seconds": 1126.610325542999,
+  "peak_rss_mib": 3017.25390625
+}

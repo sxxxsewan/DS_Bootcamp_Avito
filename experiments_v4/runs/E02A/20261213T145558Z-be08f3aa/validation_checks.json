@@ -1,0 +1,49 @@
+{
+  "synthetic_[0, 0, 0]": true,
+  "synthetic_[1, 0, 0]": true,
+  "synthetic_[3, 0, 0]": true,
+  "synthetic_[1, 1, 0]": true,
+  "synthetic_[3, 1, 0]": true,
+  "synthetic_[3, 3, 0]": true,
+  "synthetic_[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]": true,
+  "synthetic_[0, 3, 0, 1]": true,
+  "champion_feature_schema": true,
+  "memory": [
+    {
+      "phase": "feature construction",
+      "available_gib": 8.10390853881836,
+      "required_gib": 4.5
+    },
+    {
+      "phase": "R_RAW fitting",
+      "available_gib": 7.120540618896484,
+      "required_gib": 4.0
+    },
+    {
+      "phase": "R_NORM fitting",
+      "available_gib": 6.924388885498047,
+      "required_gib": 4.0
+    }
+  ],
+  "split_days": true,
+  "unique_candidate_keys": true,
+  "disjoint_searches": true,
+  "grouping_contiguous": true,
+  "complete_searches": "All rows from selected days retained; search IDs checked disjoint across selected splits.",
+  "validation_size": true,
+  "champion_control": true,
+  "target_domain": true,
+  "normalized_finite_range": true,
+  "positive_and_zero_alignment": true,
+  "single_positive_normalized_one": true,
+  "positive_normalized_ideal_one": true,
+  "zero_searches_retained": true,
+  "R_RAW_model_schema": true,
+  "R_RAW_evaluated_searches": true,
+  "R_NORM_model_schema": true,
+  "R_NORM_evaluated_searches": true,
+  "segment_partition": true,
+  "status": "PASS",
+  "runtime_seconds": 300.2124316349946,
+  "peak_rss_mib": 1554.8046875
+}

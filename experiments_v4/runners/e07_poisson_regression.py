@@ -1,0 +1,136 @@
+"""E07: Poisson regression complementarity on T2 and T3."""
+import os, sys, time, uuid, datetime
+from pathlib import Path
+START=time.monotonic()
+V4=Path(__file__).resolve().parents[1]; ROOT=V4.parent
+RUN=V4/'runs'/'E07'/(datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')+'-'+uuid.uuid4().hex[:8])
+RUN.mkdir(parents=True,exist_ok=False)
+for k in ('TMPDIR','TMP','TEMP'): os.environ[k]=str(RUN)
+for k in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS','NUMEXPR_MAX_THREADS','BLIS_NUM_THREADS','VECLIB_MAXIMUM_THREADS'): os.environ[k]='1'
+sys.path.insert(0,str(V4))
+import gc, json, re, unicodedata, resource, traceback
+from functools import lru_cache
+import numpy as np
+import pandas as pd
+import catboost
+from catboost import CatBoostRegressor, Pool
+from core.champion import TOKEN, fit_idf, transform
+from core.evaluation import KEY,LABELS,align,evaluate,validate_keys
+from core.bootstrap import compare
+from core.folds import FOLDS,check_grouping
+PARAMS=dict(loss_function='Poisson',iterations=900,depth=7,learning_rate=.05,l2_leaf_reg=5.,random_seed=42,task_type='CPU',thread_count=4,allow_writing_files=False,use_best_model=False,verbose=False)
+E00=V4/'runs/E00/20261213T140339Z-3fe235f7'
+REG={2:V4/'runs/E02A/20261213T145558Z-be08f3aa',3:V4/'runs/E02B/20261213T150636Z-8a488256'}
+BLEND={2:V4/'runs/E04A/20261213T160923Z-98023db4/T2_B_RAW_oof.csv.gz',3:V4/'runs/E04B/20261213T162436Z-60561ae2/T3_B_RAW_oof.csv.gz'}
+EXPECT={2:(1346832,39306,618995,18349,5958),3:(1965827,57655,628634,18301,5938)}
+REF={'Y42':[.30110971,.29071460,.29592089],'R_RAW':[.29788492,.28831565,.29310833],'B_RAW':[.30270174,.29252218,.29762052]}
+checks={}; timing={}; effective={}; fits=[]; status='FAIL'; reason=''; projection=[]
+def check(n,b,detail=None):
+    checks[n]={'pass':bool(b),'detail':detail}
+    if not b: raise ValueError('Check failed: '+n+' '+str(detail))
+def dump(name,obj):
+    with (RUN/name).open('x') as f: json.dump(obj,f,indent=2,allow_nan=False,default=str); f.write('\n')
+def memory(phase,required):
+    avail=int(next(x.split()[1] for x in Path('/proc/meminfo').read_text().splitlines() if x.startswith('MemAvailable:')))*1024
+    for line in Path('/proc/self/cgroup').read_text().splitlines():
+        if line.startswith('0::'):
+            leaf=Path('/sys/fs/cgroup')/line[3:].lstrip('/')
+            for p in (leaf,*leaf.parents):
+                lim,cur=p/'memory.max',p/'memory.current'
+                if lim.is_file() and cur.is_file() and lim.read_text().strip()!='max': avail=min(avail,max(0,int(lim.read_text())-int(cur.read_text())))
+    gib=avail/2**30; print(phase,'available GiB',round(gib,2),flush=True); check('memory_'+phase,gib>=required,{'available_gib':gib,'required_gib':required})
+def read(path,labels):
+    p=pd.read_csv(path,dtype=dict.fromkeys(KEY,'str'),keep_default_na=False,float_precision='round_trip')
+    check('schema_'+path.name,list(p.columns)==LABELS+['score']); return align(labels,p)
+def save(name,p,labels):
+    p.to_csv(RUN/name,index=False,mode='x',float_format='%.17g')
+    q=read(RUN/name,labels); check('roundtrip_'+name,np.array_equal(p.score.to_numpy(),q.score.to_numpy())); return q
+def norm(labels,s):
+    s=pd.Series(np.asarray(s,dtype=np.float64)); g=s.groupby(labels.search_id.reset_index(drop=True),sort=False); mean=g.transform('mean'); std=g.transform(lambda x:x.std(ddof=0)); z=(s-mean)/std.clip(lower=1e-8); z[std.eq(0)]=0
+    check('normalization_'+str(len(checks)),np.isfinite(z).all()); return z.to_numpy()
+def main():
+    global projection
+    models={d:CatBoostRegressor().load_model(str(REG[d]/'R_RAW.cbm')) for d in (2,3)}
+    names=models[2].feature_names_; check('frozen_schema',len(names)==55 and len(set(names))==55 and all(m.feature_names_==names and not m.get_cat_feature_indices() for m in models.values()))
+    projection=KEY+names[:16]+['query','title','target']; types={x:'float64' for x in names[:16]}|dict.fromkeys(KEY,'str')|{'day':'int8','target':'int8','query':'str','title':'str'}
+    all_labels={}; all_preds={}; diagnostics={}
+    for d in (2,3):
+        fold='T'+str(d); print('Starting',fold,flush=True); memory(fold+'_feature_construction',5)
+        parts=[]
+        for part in pd.read_csv(ROOT/'data/train.csv',usecols=projection,dtype=types,chunksize=100000): parts.append(part.loc[part.day.isin(list(range(d+1)))].copy())
+        raw=pd.concat(parts,ignore_index=True); del parts,part
+        train=raw.loc[raw.day.isin(FOLDS[fold][0])].sort_values('search_id',kind='stable'); valid=raw.loc[raw.day.isin(FOLDS[fold][1])].sort_values('search_id',kind='stable'); del raw; gc.collect()
+        trn,trs,vn,vs,ev=EXPECT[d]
+        for name,frame,rows,groups,days in [('train',train,trn,trs,FOLDS[fold][0]),('valid',valid,vn,vs,FOLDS[fold][1])]:
+            validate_keys(frame); check_grouping(frame); check(fold+'_'+name+'_dimensions',len(frame)==rows and frame.search_id.nunique()==groups and set(frame.day.unique())==set(days)); check(fold+'_'+name+'_labels',frame.target.isin([0,1,3]).all() and frame.groupby('search_id').day.nunique().eq(1).all())
+        check(fold+'_disjoint',not train.search_id.isin(valid.search_id).any()); labels=valid[LABELS].copy().reset_index(drop=True)
+        p={'Y42':read(E00/(fold+'_oof.csv.gz'),labels),'R_RAW':read(REG[d]/('R_RAW_'+fold+'_oof.csv.gz'),labels),'B_RAW':read(BLEND[d],labels)}
+        for n in p:
+            m,g=evaluate(labels,p[n]); check(fold+'_reference_'+n,m['evaluated_groups']==ev and abs(m['ndcg']-REF[n][d-2])<1e-7,m)
+        blend=.8*norm(labels,p['Y42'].score)+.2*norm(labels,p['R_RAW'].score); err=float(np.max(np.abs(blend-p['B_RAW'].score.to_numpy()))); check(fold+'_blend_parity',err<=1e-10,err)
+        print(fold,'fit idf and validation transform',flush=True); fitted=fit_idf(train[['query','title']]); xv=transform(valid.drop(columns='target'),fitted,names)
+        pred=models[d].predict(xv,thread_count=4); err=float(np.max(np.abs(pred-p['R_RAW'].score.to_numpy()))); check(fold+'_R_RAW_parity',err<=1e-10,err)
+        del valid; gc.collect()
+        print(fold,'train transform',flush=True); x=transform(train.drop(columns='target'),fitted,names); y=train.target.to_numpy(dtype=np.float64); del train,fitted; gc.collect()
+        check(fold+'_final_schema',list(x.columns)==names and list(xv.columns)==names)
+        memory(fold+'_fit',4); pool=Pool(x,label=y,thread_count=4); del x,y; gc.collect()
+        model=CatBoostRegressor(**PARAMS); fits.append(fold); start=time.monotonic(); print('Training',fold,flush=True); model.fit(pool); timing[fold+'_training_seconds']=time.monotonic()-start
+        path=RUN/(fold+'_R_POISSON.cbm'); check(fold+'_model_path',not path.exists()); model.save_model(str(path)); del model,pool; gc.collect()
+        model=CatBoostRegressor().load_model(str(path)); check(fold+'_model_schema',model.tree_count_==900 and model.feature_names_==names and not model.get_cat_feature_indices())
+        old=models[d].get_all_params(); new=model.get_all_params()
+        check(fold+'_objective_seed',new.get('loss_function')=='Poisson' and new.get('random_seed')==42,new)
+        effective[fold]={'frozen':old,'new':new,'differences':{k:{'R_RAW':old.get(k),'R_POISSON':new.get(k)} for k in sorted(set(old)|set(new)) if old.get(k)!=new.get(k)}}
+        rawpred=np.asarray(model.predict(xv,prediction_type='RawFormulaVal',thread_count=4),dtype=np.float64)
+        gain=np.exp(rawpred); exponent=model.predict(xv,prediction_type='Exponent',thread_count=4)
+        err=float(np.max(np.abs(gain-exponent)))
+        check(fold+'_prediction_semantics',np.isfinite(gain).all() and (gain>0).all() and np.allclose(gain,exponent,rtol=1e-10,atol=1e-12),{'max_abs_error':err})
+        def distribution(x): return dict(zip(('min','median','p95','p99','max'),map(float,np.quantile(x,[0,.5,.95,.99,1]))))
+        diagnostics[fold]={'raw_margin':distribution(rawpred),'expected_gain':distribution(gain),'exponent_max_abs_error':err}
+        p['R_POISSON']=save(fold+'_R_POISSON_oof.csv.gz',labels.assign(score=gain),labels)
+        zy=norm(labels,p['Y42'].score); zr=norm(labels,p['R_RAW'].score); zp=norm(labels,gain)
+        diagnostics[fold]['correlations']={'R_RAW_vs_R_POISSON':float(np.corrcoef(zr,zp)[0,1]),'Y42_vs_R_POISSON':float(np.corrcoef(zy,zp)[0,1]),'Y42_vs_R_RAW':float(np.corrcoef(zy,zr)[0,1])}
+        p['B_MIX']=save(fold+'_B_MIX_oof.csv.gz',labels.assign(score=.8*zy+.1*zr+.1*zp),labels)
+        p['B_POISSON']=save(fold+'_B_POISSON_oof.csv.gz',labels.assign(score=.8*zy+.2*zp),labels)
+        all_labels[fold]=labels; all_preds[fold]=p
+        del xv,model,rawpred,gain,exponent,zy,zr,zp; gc.collect(); print('Completed',fold,flush=True)
+    dump('effective_parameters.json',effective); dump('score_diagnostics.json',diagnostics)
+    check('T23_disjoint',not all_labels['T2'].search_id.isin(all_labels['T3'].search_id).any())
+    all_labels['T23']=pd.concat([all_labels['T2'],all_labels['T3']],ignore_index=True)
+    all_preds['T23']={n:pd.concat([all_preds['T2'][n],all_preds['T3'][n]],ignore_index=True) for n in all_preds['T2']}
+    rows=[]; groups={}
+    for fold in ('T2','T3','T23'):
+        labels=all_labels[fold]; expected={'T2':5958,'T3':5938,'T23':11896}[fold]; ids=None
+        for n in ('Y42','R_RAW','R_POISSON','B_RAW','B_MIX','B_POISSON'):
+            m,g=evaluate(labels,all_preds[fold][n]); check(fold+'_'+n+'_evaluated',m['evaluated_groups']==expected,m); current=g.dropna(subset=['ndcg']).index
+            if ids is None: ids=current
+            else: check(fold+'_'+n+'_evaluated_ids',ids.equals(current))
+            if n in REF: check(fold+'_'+n+'_reference_final',abs(m['ndcg']-REF[n][('T2','T3','T23').index(fold)])<1e-7,m)
+            rows.append({'fold':fold,'model':n,**m}); groups[fold,n]=g
+    metrics=pd.DataFrame(rows); metrics.to_csv(RUN/'metrics.csv',index=False,mode='x')
+    comparisons=[]; summaries={}
+    for base,alt in [('B_RAW','B_MIX'),('B_RAW','B_POISSON'),('R_RAW','R_POISSON')]:
+        s,_=compare(all_labels['T23'],all_preds['T23'][base],all_preds['T23'][alt],repetitions=10000,seed=42,batch=32); summaries[alt+'_minus_'+base]=s
+        for fold,v in [('T2',s['by_day']['2']),('T3',s['by_day']['3']),('T23',s)]: comparisons.append({'fold':fold,'comparison':alt+' minus '+base,**{k:v[k] for k in ('groups','baseline','challenger','delta','improved','degraded','unchanged')},'ci_lower':v['ci95'][0],'ci_upper':v['ci95'][1]})
+    dump('bootstrap_details.json',summaries); comp=pd.DataFrame(comparisons); comp.to_csv(RUN/'paired_comparisons.csv',index=False,mode='x')
+    segments=[]
+    for fold in ('T2','T3','T23'):
+      for challenger in ('B_MIX','B_POISSON'):
+        a=groups[fold,'B_RAW'].dropna(subset=['ndcg']); b=groups[fold,challenger].dropna(subset=['ndcg']); check(fold+'_'+challenger+'_segment_ids',a.index.equals(b.index)); labels=all_labels[fold]; pos=labels.target.gt(0).groupby(labels.search_id).sum().reindex(a.index)
+        recovered=int((a.ndcg.eq(0)&b.ndcg.ne(0)).sum()); newly=int((a.ndcg.ne(0)&b.ndcg.eq(0)).sum())
+        for name,mask in [('one_positive',pos.eq(1)),('multiple_positive',pos.ge(2))]: segments.append({'fold':fold,'comparison':challenger+' minus B_RAW','segment':name,'searches':int(mask.sum()),'delta':float((b.ndcg[mask]-a.ndcg[mask]).mean()),'recovered_zero':recovered,'newly_zero':newly,'net_zero_reduction':recovered-newly})
+    seg=pd.DataFrame(segments); seg.to_csv(RUN/'segment_metrics.csv',index=False,mode='x')
+    report='# E07 Poisson regression complementarity\n'
+    for title,frame in [('Metrics',metrics),('Paired comparisons',comp),('Segments and zero counts (fold totals repeated)',seg)]: report+='\n## '+title+'\n\n```\n'+frame.to_string(index=False)+'\n```\n'
+    (RUN/'REPORT.md').write_text(report)
+print('RUN',RUN,flush=True)
+try:
+    main(); status='PASS'
+except Exception as e:
+    reason=str(e); traceback.print_exc()
+finally:
+    timing['total_seconds']=time.monotonic()-START; timing['peak_rss_kib']=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+    for name,obj in [('validation_checks.json',checks),('runtime.json',timing),('manifest.json',{'technical_status':status,'reason':reason,'fits_started':fits,'run':str(RUN),'projection':projection,'python':sys.version,'dependencies':{'numpy':np.__version__,'pandas':pd.__version__,'catboost':catboost.__version__}})]: dump(name,obj)
+    if not (RUN/'effective_parameters.json').exists(): dump('effective_parameters.json',effective)
+    if not (RUN/'REPORT.md').exists(): (RUN/'REPORT.md').write_text('# E07 '+status+'\n\n'+reason+'\n')
+    print(status,reason,RUN,flush=True)
+sys.exit(0 if status=='PASS' else 1)

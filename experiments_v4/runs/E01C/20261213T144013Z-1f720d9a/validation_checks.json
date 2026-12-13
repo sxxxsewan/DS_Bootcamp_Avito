@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "checks": {
+    "prediction_days": true,
+    "exact_candidate_key_and_day_alignment": true,
+    "pctr_finite": true,
+    "T2_controls": true,
+    "T3_controls": true,
+    "T23_controls": true,
+    "T23_positive_segments": true,
+    "T23_champion_oracle_control": true,
+    "oracle_bounds": true,
+    "blend_scores_finite": true,
+    "T2_paired_exhaustive": true,
+    "T2_contributions": true,
+    "T2_all_zero_partition": true,
+    "T2_single_positive_zero_partition": true,
+    "T2_multiple_positives_zero_partition": true,
+    "T3_paired_exhaustive": true,
+    "T3_contributions": true,
+    "T3_all_zero_partition": true,
+    "T3_single_positive_zero_partition": true,
+    "T3_multiple_positives_zero_partition": true,
+    "T23_paired_exhaustive": true,
+    "T23_contributions": true,
+    "T23_all_zero_partition": true,
+    "T23_single_positive_zero_partition": true,
+    "T23_multiple_positives_zero_partition": true,
+    "input_artifacts_unchanged": true,
+    "champion_zero_rate_control": true
+  },
+  "runtime_seconds": 78.07208518800326,
+  "input_sha256": {
+    "experiments_v4/runs/E00/20261213T140339Z-3fe235f7/T2_oof.csv.gz": "dcd5c506f188df8390d4e346d139c930d1fb052930adb65ebf5706a9e0df0835",
+    "experiments_v4/runs/E00/20261213T140339Z-3fe235f7/T3_oof.csv.gz": "f21723b39b22a05af603cc1b222956998af65ef50f4659b1778a842a25f6523e",
+    "experiments_v4/core/evaluation.py": "423a3835cbd3d72e11f4d14943837306720b95e95c624c054b3aa7d86f75c279",
+    "experiments_v4/core/bootstrap.py": "6105bcba598ab6a5f9134029b78876e82ce4ca9a94f788bea030a5fecd74eeff"
+  }
+}

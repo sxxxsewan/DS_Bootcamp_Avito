@@ -1,0 +1,2 @@
+PASS: archived and V4 IDF identical; all 55 features in exact order match at float32 precision
+Fixture: missing text/numerics, zero denominators, singleton groups, unknown tokens, whitespace, case and numbers

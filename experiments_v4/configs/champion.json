@@ -1,0 +1,13 @@
+{
+  "training": {
+    "iterations": 700, "learning_rate": 0.05, "depth": 7,
+    "loss_function": "YetiRank", "random_seed": 42, "task_type": "CPU",
+    "thread_count": 4, "allow_writing_files": false, "use_best_model": false, "verbose": false
+  },
+  "reference_ndcg": {"T3": 0.290715, "T4": 0.299937, "T34": 0.295497, "group_holdout": 0.304999},
+  "reference_T34_groups": 12335,
+  "external_public_leaderboard": {"ndcg": 0.29526514, "evaluated_groups": 10466},
+  "legacy_folds": {"T3": "temporal_fold_1", "T4": "temporal_fold_2"},
+  "parity_sample_groups_per_fold": 128,
+  "parity_abs_tolerance": 1e-10
+}

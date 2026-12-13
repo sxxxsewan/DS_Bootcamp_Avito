@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "reason": null,
+  "run": "experiments_v4/runs/E08/20261213T181918Z-a2d6899e",
+  "input_paths": {
+    "T2": {
+      "Y42": "experiments_v4/runs/E00/20261213T140339Z-3fe235f7/T2_oof.csv.gz",
+      "R_RAW": "experiments_v4/runs/E02A/20261213T145558Z-be08f3aa/R_RAW_T2_oof.csv.gz",
+      "B_RAW": "experiments_v4/runs/E04A/20261213T160923Z-98023db4/T2_B_RAW_oof.csv.gz"
+    },
+    "T3": {
+      "Y42": "experiments_v4/runs/E00/20261213T140339Z-3fe235f7/T3_oof.csv.gz",
+      "R_RAW": "experiments_v4/runs/E02B/20261213T150636Z-8a488256/R_RAW_T3_oof.csv.gz",
+      "B_RAW": "experiments_v4/runs/E04B/20261213T162436Z-60561ae2/T3_B_RAW_oof.csv.gz"
+    }
+  },
+  "implementation_references": [
+    "experiments_v4/runners/e02c_regression_blend.py",
+    "experiments_v4/runners/e06b_matching_regression.py"
+  ],
+  "utilities": [
+    "experiments_v4/core/evaluation.py",
+    "experiments_v4/core/bootstrap.py",
+    "experiments_v4/core/folds.py"
+  ],
+  "coefficients": {
+    "B_RAW": [
+      0.8,
+      0.2
+    ],
+    "B_R35": [
+      0.65,
+      0.35
+    ]
+  },
+  "reconstruction_max_abs": {
+    "T2": 0.0,
+    "T3": 0.0
+  },
+  "model_fits": 0,
+  "runtime": {
+    "total_seconds": 115.00824621799984,
+    "peak_rss_kib": 738764
+  },
+  "python": "3.14.10 (main, Nov  4 2026, 18:21:50) [GCC 16.2.1 20260810]",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2"
+}

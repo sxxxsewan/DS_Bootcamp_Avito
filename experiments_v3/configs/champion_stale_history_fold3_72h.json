@@ -1,0 +1,28 @@
+{
+  "experiment_id": "champion_stale_history_fold3_72h",
+  "hypothesis": "Recency aging in a frozen user-history snapshot may degrade ranking.",
+  "fold": "temporal_fold_3",
+  "delay_hours": 72,
+  "features_changed": [
+    "user_item_hours_since_view",
+    "user_logcat_hours_since_view",
+    "derived log recency fields"
+  ],
+  "features_unchanged": [
+    "user_views_7d",
+    "user_item_views_7d",
+    "user_logcat_views_7d",
+    "user_logcat_view_share_7d",
+    "user_logcat_median_view_price_7d",
+    "price_vs_user_logcat_median_7d",
+    "target"
+  ],
+  "simulation_is_approximate": true,
+  "approximation_reason": "README supplies only seven-day aggregate features; raw event times and individual window membership are unavailable.",
+  "model_path": "/home/ewvn/ForGitHubProjects/DSB/models/catboost_ranker_temporal_fold_2.cbm",
+  "prediction_path": "/home/ewvn/ForGitHubProjects/DSB/experiments_v3/validation_predictions/champion_stale_history_fold3_72h.csv.gz",
+  "validation_ndcg_at_10": 0.2999023288727245,
+  "paired_delta_vs_zero_delay": -3.428164665726426e-05,
+  "paired_bootstrap_ci_95_low": -0.001791159897829428,
+  "paired_bootstrap_ci_95_high": 0.001673430519717061
+}

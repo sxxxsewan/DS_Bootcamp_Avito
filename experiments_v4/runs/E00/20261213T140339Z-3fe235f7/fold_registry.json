@@ -1,0 +1,175 @@
+{
+  "T2": {
+    "train_days": [
+      0,
+      1
+    ],
+    "validation_days": [
+      2
+    ],
+    "train": {
+      "rows": 1346832,
+      "search_groups": 39306,
+      "evaluated_groups": 12999,
+      "target_distribution": {
+        "0": 1320432,
+        "1": 25747,
+        "3": 653
+      }
+    },
+    "validation": {
+      "rows": 618995,
+      "search_groups": 18349,
+      "evaluated_groups": 5958,
+      "target_distribution": {
+        "0": 607102,
+        "1": 11569,
+        "3": 324
+      }
+    },
+    "search_overlap": 0,
+    "duplicate_keys": 0,
+    "multi_day_searches": 0,
+    "strictly_forward": true,
+    "feature_fit": "IDF on training query/title only; no labels passed to feature adapter"
+  },
+  "T3": {
+    "train_days": [
+      0,
+      1,
+      2
+    ],
+    "validation_days": [
+      3
+    ],
+    "train": {
+      "rows": 1965827,
+      "search_groups": 57655,
+      "evaluated_groups": 18957,
+      "target_distribution": {
+        "0": 1927534,
+        "1": 37316,
+        "3": 977
+      }
+    },
+    "validation": {
+      "rows": 628634,
+      "search_groups": 18301,
+      "evaluated_groups": 5938,
+      "target_distribution": {
+        "0": 616944,
+        "1": 11418,
+        "3": 272
+      }
+    },
+    "search_overlap": 0,
+    "duplicate_keys": 0,
+    "multi_day_searches": 0,
+    "strictly_forward": true,
+    "feature_fit": "IDF on training query/title only; no labels passed to feature adapter"
+  },
+  "T4": {
+    "train_days": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "validation_days": [
+      4
+    ],
+    "train": {
+      "rows": 2594461,
+      "search_groups": 75956,
+      "evaluated_groups": 24895,
+      "target_distribution": {
+        "0": 2544478,
+        "1": 48734,
+        "3": 1249
+      }
+    },
+    "validation": {
+      "rows": 646811,
+      "search_groups": 19084,
+      "evaluated_groups": 6397,
+      "target_distribution": {
+        "0": 634148,
+        "1": 12344,
+        "3": 319
+      }
+    },
+    "search_overlap": 0,
+    "duplicate_keys": 0,
+    "multi_day_searches": 0,
+    "strictly_forward": true,
+    "feature_fit": "IDF on training query/title only; no labels passed to feature adapter"
+  },
+  "T23": {
+    "components": [
+      "T2",
+      "T3"
+    ],
+    "validation_days": [
+      2,
+      3
+    ],
+    "validation": {
+      "rows": 1247629,
+      "search_groups": 36650,
+      "evaluated_groups": 11896,
+      "target_distribution": {
+        "0": 1224046,
+        "1": 22987,
+        "3": 596
+      }
+    },
+    "duplicate_keys": 0,
+    "multi_day_searches": 0
+  },
+  "T34": {
+    "components": [
+      "T3",
+      "T4"
+    ],
+    "validation_days": [
+      3,
+      4
+    ],
+    "validation": {
+      "rows": 1275445,
+      "search_groups": 37385,
+      "evaluated_groups": 12335,
+      "target_distribution": {
+        "0": 1251092,
+        "1": 23762,
+        "3": 591
+      }
+    },
+    "duplicate_keys": 0,
+    "multi_day_searches": 0
+  },
+  "T234": {
+    "components": [
+      "T2",
+      "T3",
+      "T4"
+    ],
+    "validation_days": [
+      2,
+      3,
+      4
+    ],
+    "validation": {
+      "rows": 1894440,
+      "search_groups": 55734,
+      "evaluated_groups": 18293,
+      "target_distribution": {
+        "0": 1858194,
+        "1": 35331,
+        "3": 915
+      }
+    },
+    "duplicate_keys": 0,
+    "multi_day_searches": 0
+  }
+}

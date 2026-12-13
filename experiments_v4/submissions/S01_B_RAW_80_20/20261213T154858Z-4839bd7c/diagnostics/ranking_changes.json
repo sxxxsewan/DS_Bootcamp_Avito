@@ -1,0 +1,12 @@
+{
+  "searches": 29368,
+  "identical_ordered_top10": 2600,
+  "changed_ordered_top10": 26768,
+  "changed_membership": 11916,
+  "changed_top1": 3475,
+  "mean_top10_overlap": 0.95487265050395,
+  "changed_ordered_percent": 91.14682647779897,
+  "changed_top1_percent": 11.832606919095614,
+  "constant_champion": 190,
+  "constant_r_raw": 190
+}
